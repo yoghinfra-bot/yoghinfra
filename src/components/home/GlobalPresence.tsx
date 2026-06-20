@@ -16,14 +16,14 @@ function getFlagEmoji(countryName: string): string {
 
 export default function GlobalPresence() {
   return (
-    <section id="global" className="py-24 bg-brand-bg overflow-hidden">
+    <section id="global" className="py-24 bg-gray-50 overflow-hidden">
       <div className="section-container">
         {/* Header */}
         <div className="text-center mb-16">
           <div className="section-tag justify-center">
-            <span className="w-8 h-0.5 bg-gold" />
+            <span className="w-8 h-0.5 bg-corporate" />
             Global Presence
-            <span className="w-8 h-0.5 bg-gold" />
+            <span className="w-8 h-0.5 bg-corporate" />
           </div>
           <h2 className="section-heading mb-4">
             Exporting to{" "}
@@ -44,7 +44,7 @@ export default function GlobalPresence() {
                 className="flex-shrink-0 flex items-center gap-2.5 bg-white border border-gray-100 rounded-full px-5 py-2.5 shadow-sm"
               >
                 <span className="text-xl">{getFlagEmoji(country)}</span>
-                <span className="text-navy font-medium text-sm">{country}</span>
+                <span className="text-charcoal font-medium text-sm">{country}</span>
               </div>
             ))}
           </div>
@@ -104,12 +104,12 @@ export default function GlobalPresence() {
               { region: "Americas", countries: "USA, Canada, Brazil, Mexico, Argentina", count: "5+" },
               { region: "Africa", countries: "South Africa, Nigeria, Kenya", count: "4+" },
             ].map((region) => (
-              <div key={region.region} className="bg-white rounded-2xl p-5 border border-gray-100 hover:border-gold/30 transition-colors group">
+              <div key={region.region} className="bg-white rounded-2xl p-5 border border-gray-100 hover:border-corporate/30 transition-colors group">
                 <div className="flex items-center justify-between mb-1">
-                  <h4 className="font-display font-bold text-navy text-sm group-hover:text-gold transition-colors">
+                  <h4 className="font-display font-bold text-charcoal text-sm group-hover:text-corporate transition-colors">
                     {region.region}
                   </h4>
-                  <span className="text-gold font-bold text-sm">{region.count} countries</span>
+                  <span className="text-corporate font-bold text-sm">{region.count} countries</span>
                 </div>
                 <p className="text-gray-500 text-xs leading-relaxed">{region.countries}</p>
               </div>

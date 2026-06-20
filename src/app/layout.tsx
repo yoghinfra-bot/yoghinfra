@@ -15,16 +15,16 @@ const rajdhani = Rajdhani({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.angelmetalalloys.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.yoghinfra.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Angel Metal & Alloys | SS/Carbon Steel Pipe Fittings & Flanges Manufacturer, Ahmedabad",
-    template: "%s | Angel Metal & Alloys",
+    default: "YOGH INFRA | SS/Carbon Steel Pipe Fittings & Flanges Manufacturer, Ahmedabad",
+    template: "%s | YOGH INFRA",
   },
   description:
-    "Angel Metal & Alloys — leading manufacturer & exporter of Stainless Steel/Carbon Steel pipe fittings, flanges & forged components in Ahmedabad, Gujarat. ISO certified. 30+ countries served since 2007.",
+    "YOGH INFRA — leading manufacturer & exporter of Stainless Steel/Carbon Steel pipe fittings, flanges & forged components in Ahmedabad, Gujarat. ISO certified. 30+ countries served since 2007.",
   keywords: [
     "SS/Carbon Steel flanges manufacturer Ahmedabad",
     "stainless steel/carbon steel pipe fittings Gujarat",
@@ -33,13 +33,13 @@ export const metadata: Metadata = {
     "ASME B16.9 fittings India",
     "forged fittings exporter India",
     "pipe fittings manufacturer Gujarat",
-    "Angel Metal Alloys Ahmedabad",
+    "Yogh Infra Alloys Ahmedabad",
     "stainless steel/carbon steel flanges supplier",
     "duplex pipe fittings manufacturer India",
   ],
-  authors: [{ name: "Angel Metal & Alloys", url: siteUrl }],
-  creator: "Angel Metal & Alloys",
-  publisher: "Angel Metal & Alloys",
+  authors: [{ name: "YOGH INFRA", url: siteUrl }],
+  creator: "YOGH INFRA",
+  publisher: "YOGH INFRA",
   robots: {
     index: true,
     follow: true,
@@ -49,8 +49,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: siteUrl,
-    siteName: "Angel Metal & Alloys",
-    title: "Angel Metal & Alloys | SS/Carbon Steel Pipe Fittings & Flanges Manufacturer, Ahmedabad",
+    siteName: "YOGH INFRA",
+    title: "YOGH INFRA | SS/Carbon Steel Pipe Fittings & Flanges Manufacturer, Ahmedabad",
     description:
       "Leading manufacturer & exporter of Stainless Steel/Carbon Steel pipe fittings, flanges & forged components. ISO certified. Export to 30+ countries.",
     images: [
@@ -58,13 +58,13 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Angel Metal & Alloys — SS/Carbon Steel Pipe Fittings Manufacturer",
+        alt: "YOGH INFRA — SS/Carbon Steel Pipe Fittings Manufacturer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Angel Metal & Alloys | SS/Carbon Steel Pipe Fittings Manufacturer",
+    title: "YOGH INFRA | SS/Carbon Steel Pipe Fittings Manufacturer",
     description: "ISO certified SS/Carbon Steel pipe fittings & flanges manufacturer in Ahmedabad. Export to 30+ countries.",
     images: ["/og-image.jpg"],
   },
@@ -80,14 +80,14 @@ export const metadata: Metadata = {
 const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  name: "Angel Metal & Alloys",
+  name: "YOGH INFRA",
   url: siteUrl,
   logo: `${siteUrl}/logo.png`,
   description:
     "Manufacturer & exporter of Stainless Steel/Carbon Steel pipe fittings, flanges and forged components based in Ahmedabad, Gujarat, India.",
   foundingDate: "2007",
-  telephone: "+91-9974334455",
-  email: "info@angelalloys.com",
+  telephone: "+91-9662679224",
+  email: "info@yoghinfra.com",
   address: {
     "@type": "PostalAddress",
     streetAddress: "B-820 Sun West Bank, Opp Rajasthan Hospital",
@@ -104,13 +104,13 @@ const organizationJsonLd = {
   contactPoint: [
     {
       "@type": "ContactPoint",
-      telephone: "+91-9974334455",
+      telephone: "+91-9662679224",
       contactType: "sales",
       availableLanguage: ["English", "Hindi", "Gujarati"],
     },
     {
       "@type": "ContactPoint",
-      email: "info@angelalloys.com",
+      email: "info@yoghinfra.com",
       contactType: "customer service",
     },
   ],

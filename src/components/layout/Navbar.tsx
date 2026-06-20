@@ -2,18 +2,18 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { Menu, X, ChevronDown, Phone, Mail, Globe, ShieldCheck, MessageCircle } from "lucide-react";
-import { PRODUCT_CATEGORIES } from "@/types";
+import { Menu, X, ChevronDown, MoveRight } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+import { Logo } from "@/components/ui/Logo";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const pathname = usePathname();
+  const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
+      setIsScrolled(window.scrollY > 20);
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
@@ -21,6 +21,7 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Home", href: "/" },
+    { name: "Products", href: "/products", hasDropdown: true },
     { name: "Materials", href: "/materials" },
     { name: "Industries", href: "/industries" },
     { name: "Blog", href: "/blog" },
@@ -28,255 +29,166 @@ export default function Navbar() {
     { name: "Contact", href: "/contact" },
   ];
 
+  const productCategories = [
+    { title: "Butt Weld Fittings", desc: "Seamless & welded SS/Carbon...", tag: "SS/Carbon Steel" },
+    { title: "Flanges", desc: "High-integrity flanges (Weld Nec...", tag: "SS/Carbon Steel" },
+    { title: "SS/Carbon Steel Flanges", desc: "Premium stainless steel/carbon...", tag: "SS/Carbon Steel" },
+    { title: "Forged Fittings", desc: "High-pressure socket weld and...", tag: "SS/Carbon Steel" },
+    { title: "Pipe Nipples", desc: "Close, short, and long nipples...", tag: "SS/Carbon Steel" },
+    { title: "Stub Ends", desc: "MSS SP-43 Type A & B stub end...", tag: "SS/Carbon Steel" },
+    { title: "Branch Connections (Olets)", desc: "Weldolets, Threadolets, and...", tag: "SS/Carbon Steel" },
+    { title: "Pipes & Tubes", desc: "Seamless and welded stainless...", tag: "SS/Carbon Steel" },
+    { title: "Industrial Valves", desc: "Gate, globe, check, and ball valv...", tag: "SS/Carbon Steel" },
+    { title: "Industrial Fasteners", desc: "High-strength stainless...", tag: "SS/Carbon Steel" },
+    { title: "Dairy Fittings", desc: "Sanitary stainless steel/carbon...", tag: "SS/Carbon Steel" },
+    { title: "Instrumentation Fittings", desc: "Precision double ferrule tube...", tag: "SS/Carbon Steel" },
+    { title: "Sheets, Plates & Coils", desc: "High-quality stainless steel/carb...", tag: "SS/Carbon Steel" },
+  ];
+
   return (
     <>
-      {/* TOP BAR */}
-      <div className="bg-navy text-white py-1.5 hidden lg:block border-b border-white/5">
-        <div className="section-container flex items-center justify-between text-xs font-medium">
-          <div className="flex items-center gap-6">
-            <div className="flex items-center gap-2">
-              <Phone size={12} className="text-gold" />
-              <a href="tel:+919974334455">+91 9974334455</a>
-            </div>
-            <div className="flex items-center gap-2 text-silver/80 hover:text-white transition-colors">
-              <Mail size={14} className="text-gold" />
-              <a href="mailto:info@angelalloys.com">info@angelalloys.com</a>
-            </div>
-          </div>
-          <div className="flex items-center gap-4">
-            <div className="flex items-center gap-1.5 text-gold bg-gold/10 px-2 py-0.5 rounded-sm">
-              <Globe size={12} />
-              <span>Worldwide Export</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* MAIN NAV */}
-      <header
-        className={`sticky top-0 z-40 w-full transition-all duration-300 bg-white border-b border-gray-100 ${
-          isScrolled ? "shadow-md shadow-gray-200/50 py-2" : "py-3 lg:py-4"
+      <motion.nav
+        initial={{ y: -100 }}
+        animate={{ y: 0 }}
+        transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+        className={`fixed w-full z-50 transition-all duration-500 bg-white shadow-sm border-b border-gray-200 ${
+          isScrolled ? "py-2 lg:py-3" : "py-3 lg:py-4"
         }`}
       >
-        <div className="section-container flex items-center justify-between">
-          
-          {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 flex-shrink-0 group">
-            <img 
-              src="https://res.cloudinary.com/doudwrrwz/image/upload/q_auto/f_auto/v1779628595/lohi_j6uiop.png" 
-              alt="Angel Metal Logo" 
-              className="h-12 lg:h-14 w-auto object-contain transition-opacity hover:opacity-90"
-            />
-            <div className="flex flex-col items-center justify-center text-center">
-              <span className="font-display font-black text-2xl lg:text-[32px] text-navy tracking-tight group-hover:text-gold transition-colors leading-none">
-                ANGEL
-              </span>
-              <span className="font-sans text-[9px] lg:text-[10px] font-bold text-gray-500 tracking-[0.15em] uppercase mt-1">
-                Metal and Alloys
-              </span>
-            </div>
-          </Link>
-
-          {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-8">
-            <Link
-              href="/"
-              className={`text-sm font-bold transition-colors hover:text-gold ${
-                pathname === "/" ? "text-gold" : "text-navy"
-              }`}
-            >
-              Home
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex justify-between items-center">
+            
+            {/* Brand Logo */}
+            <Link href="/" className="flex items-center group overflow-hidden py-1">
+              <Logo variant="light" />
             </Link>
 
-            {/* Products Dropdown */}
-            <div className="relative group">
-              <button
-                className={`flex items-center gap-1 text-sm font-bold transition-colors hover:text-gold ${
-                  pathname.startsWith("/products") ? "text-gold" : "text-navy"
-                }`}
-              >
-                Products <ChevronDown size={14} className="group-hover:rotate-180 transition-transform duration-300" />
-              </button>
-              
-              <div className="absolute top-full left-1/2 -translate-x-1/2 pt-6 opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-300">
-                <div className="bg-white rounded-xl shadow-2xl border border-gray-100 w-[600px] p-6 grid grid-cols-2 gap-x-8 gap-y-4 relative before:absolute before:-top-2 before:left-1/2 before:-translate-x-1/2 before:border-8 before:border-transparent before:border-b-white">
-                  {PRODUCT_CATEGORIES.map((cat) => (
-                    <Link
-                      key={cat.slug}
-                      href={`/products/${cat.slug}`}
-                      className="group/item flex items-start gap-3 p-2 rounded-lg hover:bg-brand-bg transition-colors"
-                    >
-                      <div className="w-8 h-8 rounded-md bg-navy/5 flex items-center justify-center text-navy group-hover/item:bg-navy group-hover/item:text-gold transition-colors flex-shrink-0">
-                        <span className="font-display font-bold text-sm">SS/Carbon Steel</span>
-                      </div>
-                      <div>
-                        <div className="text-sm font-bold text-navy group-hover/item:text-gold transition-colors mb-0.5">
-                          {cat.label}
-                        </div>
-                        <div className="text-xs text-gray-500 line-clamp-1">{cat.description}</div>
-                      </div>
-                    </Link>
-                  ))}
-                  <div className="col-span-2 mt-2 pt-4 border-t border-gray-100 text-center">
-                    <Link href="/products" className="text-sm font-bold text-gold hover:text-navy transition-colors">
-                      View Full Catalog &rarr;
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Remaining Links */}
-            {navLinks.slice(1).map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={`text-sm font-bold transition-colors hover:text-gold ${
-                  pathname === link.href ? "text-gold" : "text-navy"
-                }`}
-              >
-                {link.name}
-              </Link>
-            ))}
-          </nav>
-
-          {/* CTA Buttons */}
-          <div className="hidden lg:flex items-center gap-3">
-            <Link
-              href="/request-quote"
-              className="px-5 py-2.5 bg-gold text-navy font-bold text-sm rounded-lg hover:bg-white transition-colors shadow-lg shadow-gold/20"
-            >
-              Request Quote
-            </Link>
-            <a
-              href="https://wa.me/919974334455"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 px-5 py-2.5 bg-green-500 text-white font-bold text-sm rounded-lg hover:bg-green-600 transition-colors shadow-lg shadow-green-500/20"
-            >
-              <MessageCircle size={16} /> WhatsApp
-            </a>
-          </div>
-
-          {/* Mobile Menu Toggle */}
-          <button
-            className="lg:hidden text-navy p-2 hover:bg-gray-50 rounded-lg transition-colors"
-            onClick={() => setIsMobileMenuOpen(true)}
-            aria-label="Open Menu"
-          >
-            <Menu size={28} />
-          </button>
-        </div>
-      </header>
-
-      {/* Mobile Drawer */}
-      <div
-        className={`fixed inset-0 z-50 bg-navy/80 backdrop-blur-sm transition-opacity duration-300 lg:hidden ${
-          isMobileMenuOpen ? "opacity-100" : "opacity-0 pointer-events-none"
-        }`}
-        onClick={() => setIsMobileMenuOpen(false)}
-      />
-      <div
-        className={`fixed inset-y-0 right-0 z-50 w-full max-w-sm bg-white shadow-2xl transition-transform duration-300 ease-in-out lg:hidden flex flex-col ${
-          isMobileMenuOpen ? "translate-x-0" : "translate-x-full"
-        }`}
-      >
-        <div className="flex items-center justify-between p-6 border-b border-gray-100">
-          <Link href="/" className="flex items-center gap-3" onClick={() => setIsMobileMenuOpen(false)}>
-            <img 
-              src="https://res.cloudinary.com/doudwrrwz/image/upload/q_auto/f_auto/v1779628595/lohi_j6uiop.png" 
-              alt="Angel Metal & Alloys Logo" 
-              className="h-12 w-auto object-contain"
-            />
-            <div className="flex flex-col items-center justify-center text-center">
-              <span className="font-display font-black text-2xl text-navy tracking-tight leading-none">
-                ANGEL
-              </span>
-              <span className="font-sans text-[9px] font-bold text-gray-500 tracking-[0.15em] uppercase mt-1">
-                Metal and Alloys
-              </span>
-            </div>
-          </Link>
-          <button
-            className="text-gray-500 hover:text-red-500 p-2"
-            onClick={() => setIsMobileMenuOpen(false)}
-          >
-            <X size={24} />
-          </button>
-        </div>
-
-        <div className="flex-1 overflow-y-auto py-6 px-6 space-y-6">
-          <div className="flex flex-col space-y-4">
-            <Link
-              href="/"
-              className="text-lg font-bold text-navy hover:text-gold"
-              onClick={() => setIsMobileMenuOpen(false)}
-            >
-              Home
-            </Link>
-            <div className="space-y-3">
-              <div className="text-lg font-bold text-navy">Products</div>
-              <div className="pl-4 border-l-2 border-gray-100 space-y-3">
-                <Link
-                  href="/products"
-                  className="block text-gray-600 hover:text-gold"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                >
-                  All Products
-                </Link>
-                {PRODUCT_CATEGORIES.map((cat) => (
-                  <Link
-                    key={cat.slug}
-                    href={`/products/${cat.slug}`}
-                    className="block text-gray-600 hover:text-gold"
-                    onClick={() => setIsMobileMenuOpen(false)}
+            {/* Desktop Navigation */}
+            <div className="hidden lg:flex items-center gap-6 xl:gap-8">
+              <div className="flex items-center gap-6 xl:gap-8 px-4 py-2 relative">
+                {navLinks.map((link) => (
+                  <div 
+                    key={link.name}
+                    className="relative group h-full py-4"
+                    onMouseEnter={() => link.hasDropdown && setActiveDropdown(link.name)}
+                    onMouseLeave={() => link.hasDropdown && setActiveDropdown(null)}
                   >
-                    {cat.label}
-                  </Link>
+                    <Link 
+                      href={link.href}
+                      className={`flex items-center gap-1 text-sm font-bold transition-colors duration-300 relative ${
+                        activeDropdown === link.name ? 'text-corporate' : 'text-charcoal group-hover:text-corporate'
+                      }`}
+                    >
+                      {link.name}
+                      {link.hasDropdown && <ChevronDown size={14} className={`transition-transform duration-300 ${activeDropdown === link.name ? 'rotate-180' : ''}`} />}
+                      <span className={`absolute -bottom-1 left-0 h-[2px] bg-corporate transition-all duration-300 rounded-full ${
+                        activeDropdown === link.name ? 'w-full' : 'w-0 group-hover:w-full'
+                      }`}></span>
+                    </Link>
+
+                    {/* Mega Menu Dropdown */}
+                    {link.hasDropdown && (
+                      <AnimatePresence>
+                        {activeDropdown === link.name && (
+                          <motion.div
+                            initial={{ opacity: 0, y: 10 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            exit={{ opacity: 0, y: 10 }}
+                            transition={{ duration: 0.2 }}
+                            className="absolute top-[100%] left-1/2 -translate-x-1/2 w-[800px] bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden"
+                          >
+                            <div className="p-8">
+                              <div className="grid grid-cols-2 gap-x-8 gap-y-6">
+                                {productCategories.map((cat, idx) => (
+                                  <Link href={`/products#${cat.title.toLowerCase().replace(/[\s&]+/g, '-')}`} key={idx} className="group/item flex items-start gap-4">
+                                    <div className="flex-shrink-0 mt-1">
+                                      <span className="text-[10px] font-bold px-2 py-1 bg-gray-100 text-charcoal rounded-md whitespace-nowrap">
+                                        {cat.tag}
+                                      </span>
+                                    </div>
+                                    <div>
+                                      <h4 className="text-sm font-bold text-charcoal group-hover/item:text-corporate transition-colors">
+                                        {cat.title}
+                                      </h4>
+                                      <p className="text-xs text-gray-500 mt-1">
+                                        {cat.desc}
+                                      </p>
+                                    </div>
+                                  </Link>
+                                ))}
+                              </div>
+                            </div>
+                            
+                            <div className="bg-gray-50 p-4 text-center border-t border-gray-100">
+                              <Link href="/products" className="inline-flex items-center justify-center text-sm font-bold text-corporate hover:text-corporate-dark transition-colors">
+                                View Full Catalog
+                                <MoveRight size={16} className="ml-2" />
+                              </Link>
+                            </div>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    )}
+                  </div>
                 ))}
               </div>
             </div>
-            {navLinks.slice(1).map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="text-lg font-bold text-navy hover:text-gold"
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                {link.name}
-              </Link>
-            ))}
-          </div>
 
-          <div className="pt-6 border-t border-gray-100 space-y-3">
-            <Link
-              href="/request-quote"
-              className="flex justify-center w-full px-5 py-3 bg-navy text-white font-bold rounded-lg hover:bg-gold transition-colors"
-              onClick={() => setIsMobileMenuOpen(false)}
+            {/* Mobile Menu Toggle */}
+            <button 
+              className="lg:hidden p-2 text-charcoal hover:text-corporate transition-colors"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             >
-              Request Quote
-            </Link>
-            <a
-              href="https://wa.me/919974334455"
-              className="flex items-center justify-center gap-2 w-full px-5 py-3 bg-green-500 text-white font-bold rounded-lg hover:bg-green-600 transition-colors"
-              onClick={() => setIsMobileMenuOpen(false)}
-            >
-              <MessageCircle size={18} /> WhatsApp
-            </a>
-          </div>
-
-          <div className="space-y-2 pt-6">
-            <div className="flex items-center gap-2 text-gray-600 text-sm">
-              <Phone size={16} className="text-gold" />
-              <a href="tel:+919974334455">+91 9974334455</a>
-            </div>
-            <div className="flex items-center gap-2 text-gray-600 text-sm">
-              <Mail size={16} className="text-gold" />
-              <a href="mailto:info@angelalloys.com">info@angelalloys.com</a>
-            </div>
+              {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+            </button>
           </div>
         </div>
-      </div>
+      </motion.nav>
+
+      {/* Mobile Menu Overlay */}
+      <AnimatePresence>
+        {isMobileMenuOpen && (
+          <motion.div 
+            initial={{ opacity: 0, backdropFilter: "blur(0px)" }}
+            animate={{ opacity: 1, backdropFilter: "blur(20px)" }}
+            exit={{ opacity: 0, backdropFilter: "blur(0px)" }}
+            className="fixed inset-0 z-40 bg-white/95 lg:hidden pt-24 overflow-y-auto"
+          >
+            <div className="flex flex-col items-center gap-8 p-8 min-h-screen">
+              {navLinks.map((link, i) => (
+                <motion.div
+                  key={link.name}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: i * 0.1 }}
+                >
+                  <Link 
+                    href={link.href}
+                    onClick={() => setIsMobileMenuOpen(false)}
+                    className="text-2xl font-display font-bold text-charcoal hover:text-corporate"
+                  >
+                    {link.name}
+                  </Link>
+                </motion.div>
+              ))}
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.5 }}
+                className="w-full mt-4"
+              >
+                <Link 
+                  href="/request-quote"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className="btn-corporate w-full flex justify-center text-lg py-4"
+                >
+                  Request Quote
+                </Link>
+              </motion.div>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </>
   );
 }

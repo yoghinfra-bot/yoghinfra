@@ -33,7 +33,7 @@ export default function AnalyticsPage() {
   if (loading || !data) {
     return (
       <div className="flex items-center justify-center min-h-[60vh]">
-        <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-navy"></div>
+        <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-slate-900"></div>
       </div>
     );
   }
@@ -52,7 +52,7 @@ export default function AnalyticsPage() {
     <div className="space-y-6 pb-12">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-display font-bold text-navy">Marketing & Analytics</h1>
+          <h1 className="text-2xl font-display font-bold text-charcoal">Marketing & Analytics</h1>
           <p className="text-gray-500 text-sm mt-1">Deep dive into inquiry sources, conversion funnels, and geographic data.</p>
         </div>
       </div>
@@ -61,7 +61,7 @@ export default function AnalyticsPage() {
         {/* Source Tracker */}
         <div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
           <div className="flex items-center justify-between mb-6">
-            <h3 className="font-display font-bold text-navy">UTM Source Tracker</h3>
+            <h3 className="font-display font-bold text-charcoal">UTM Source Tracker</h3>
             <Share2 size={18} className="text-gray-400" />
           </div>
           <div className="h-[300px]">
@@ -80,7 +80,7 @@ export default function AnalyticsPage() {
         {/* Funnel */}
         <div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
           <div className="flex items-center justify-between mb-6">
-            <h3 className="font-display font-bold text-navy">Conversion Funnel</h3>
+            <h3 className="font-display font-bold text-charcoal">Conversion Funnel</h3>
             <Activity size={18} className="text-gray-400" />
           </div>
           <div className="h-[300px]">
@@ -99,11 +99,11 @@ export default function AnalyticsPage() {
         {/* Geographic Mix */}
         <div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
           <div className="flex items-center justify-between mb-6">
-            <h3 className="font-display font-bold text-navy">Export vs Domestic</h3>
+            <h3 className="font-display font-bold text-charcoal">Export vs Domestic</h3>
             <Globe size={18} className="text-gray-400" />
           </div>
           <div className="flex flex-col items-center justify-center h-[300px]">
-            <div className="text-5xl font-display font-bold text-navy mb-2">
+            <div className="text-5xl font-display font-bold text-charcoal mb-2">
               {Math.round((stats.exportLeads / (stats.total || 1)) * 100)}%
             </div>
             <div className="text-sm font-semibold text-gray-500 uppercase tracking-widest mb-8">Export Ratio</div>

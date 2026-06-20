@@ -9,9 +9,9 @@ import { ArrowRight, SlidersHorizontal } from "lucide-react";
 export const revalidate = 3600; // ISR cache 1 hour
 
 export const metadata: Metadata = {
-  title: "SS/Carbon Steel Pipe Fittings, Flanges Catalogue | Angel Metal Ahmedabad",
+  title: "SS/Carbon Steel Pipe Fittings, Flanges Catalogue | Yogh Infra Ahmedabad",
   description:
-    "Browse Angel Metal & Alloys' complete catalog of Stainless Steel/Carbon Steel pipe fittings, flanges, forged fittings, pipe nipples and stub ends. All grades: 304, 316L, Duplex, 904L. ASME, ASTM, EN standards.",
+    "Browse YOGH INFRA' complete catalog of Stainless Steel/Carbon Steel pipe fittings, flanges, forged fittings, pipe nipples and stub ends. All grades: 304, 316L, Duplex, 904L. ASME, ASTM, EN standards.",
   keywords: ["SS/Carbon Steel pipe fittings catalog", "stainless steel/carbon steel flanges list", "butt weld fittings India", "forged fittings manufacturer Gujarat"],
   alternates: { canonical: "/products" },
 };
@@ -58,16 +58,16 @@ export default async function ProductsPage() {
         </div>
 
         <div className="section-container relative z-10">
-          <nav className="flex items-center gap-2 text-silver/60 text-xs mb-6">
-            <Link href="/" className="hover:text-gold transition-colors">Home</Link>
+          <nav className="flex items-center gap-2 text-chrome-dark/60 text-xs mb-6">
+            <Link href="/" className="hover:text-corporate transition-colors">Home</Link>
             <span>/</span>
-            <span className="text-gold">Products</span>
+            <span className="text-corporate">Products</span>
           </nav>
           <h1 className="section-heading-white mb-4">
             SS/Carbon Steel Pipe Fittings &{" "}
             <span className="text-gradient-gold">Flanges Catalog</span>
           </h1>
-          <p className="text-silver/90 text-lg max-w-2xl leading-relaxed">
+          <p className="text-chrome-dark/90 text-lg max-w-2xl leading-relaxed">
             Manufacturer of SS/Carbon Steel butt weld fittings, flanges, forged fittings, pipe nipples 
             and stub ends in all grades — ASME B16.9, ASTM A403, EN 10253 and more.
           </p>
@@ -84,7 +84,7 @@ export default async function ProductsPage() {
             </div>
             <Link
               href="/products"
-              className="flex-shrink-0 px-4 py-1.5 rounded-full text-xs font-semibold bg-navy text-white"
+              className="flex-shrink-0 px-4 py-1.5 rounded-full text-xs font-semibold bg-pearl text-charcoal"
             >
               All Products
             </Link>
@@ -92,7 +92,7 @@ export default async function ProductsPage() {
               <Link
                 key={cat.slug}
                 href={`/products/${cat.slug}`}
-                className="flex-shrink-0 px-4 py-1.5 rounded-full text-xs font-medium text-gray-600 hover:bg-brand-bg hover:text-gold transition-colors border border-gray-200"
+                className="flex-shrink-0 px-4 py-1.5 rounded-full text-xs font-medium text-gray-600 hover:bg-gray-50 hover:text-corporate transition-colors border border-gray-200"
               >
                 {cat.shortLabel}
               </Link>
@@ -102,7 +102,7 @@ export default async function ProductsPage() {
       </div>
 
       {/* Products by Category */}
-      <div className="py-16 bg-brand-bg">
+      <div className="py-16 bg-gray-50">
         <div className="section-container space-y-20">
           {PRODUCT_CATEGORIES.map((cat) => {
             const catProducts = byCategory[cat.slug] ?? [];
@@ -113,15 +113,15 @@ export default async function ProductsPage() {
                 <div className="flex items-end justify-between mb-8">
                   <div>
                     <div className="section-tag">
-                      <span className="w-6 h-0.5 bg-gold" />
+                      <span className="w-6 h-0.5 bg-corporate" />
                       {cat.label}
                     </div>
-                    <h2 className="text-2xl font-display font-bold text-navy">{cat.label}</h2>
+                    <h2 className="text-2xl font-display font-bold text-charcoal">{cat.label}</h2>
                     <p className="text-gray-500 text-sm mt-1 max-w-xl">{cat.description}</p>
                   </div>
                   <Link
                     href={`/products/${cat.slug}`}
-                    className="flex items-center gap-2 text-gold text-sm font-semibold hover:underline flex-shrink-0"
+                    className="flex items-center gap-2 text-corporate text-sm font-semibold hover:underline flex-shrink-0"
                   >
                     View all <ArrowRight size={14} />
                   </Link>
@@ -146,19 +146,19 @@ export default async function ProductsPage() {
                             loading="lazy"
                           />
                         ) : (
-                          <div className="w-14 h-14 rounded-2xl bg-navy/10 flex items-center justify-center">
-                            <span className="text-navy/40 font-display font-black text-xl">SS/Carbon Steel</span>
+                          <div className="w-14 h-14 rounded-2xl bg-pearl/10 flex items-center justify-center">
+                            <span className="text-charcoal/40 font-display font-black text-xl">SS/Carbon Steel</span>
                           </div>
                         )}
                       </div>
                       <div className="p-4">
-                        <h3 className="font-display font-bold text-navy text-sm mb-1.5 group-hover:text-gold transition-colors line-clamp-1">
+                        <h3 className="font-display font-bold text-charcoal text-sm mb-1.5 group-hover:text-corporate transition-colors line-clamp-1">
                           {product.name}
                         </h3>
                         {product.short_description && (
                           <p className="text-gray-500 text-xs line-clamp-2 mb-3">{product.short_description}</p>
                         )}
-                        <div className="flex items-center gap-1 text-gold text-xs font-semibold">
+                        <div className="flex items-center gap-1 text-corporate text-xs font-semibold">
                           Get Quote <ArrowRight size={11} />
                         </div>
                       </div>

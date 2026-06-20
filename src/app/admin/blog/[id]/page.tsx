@@ -20,7 +20,7 @@ export default function BlogFormPage() {
     slug: "",
     excerpt: "",
     content: "",
-    author: "Angel Metal & Alloys",
+    author: "YOGH INFRA",
     published: false,
     meta_title: "",
     meta_description: "",
@@ -81,7 +81,7 @@ export default function BlogFormPage() {
           <Link href="/admin/blog" className="p-2 border border-gray-200 rounded-lg hover:bg-gray-50 text-gray-500">
             <ArrowLeft size={20} />
           </Link>
-          <h1 className="text-2xl font-display font-bold text-navy">
+          <h1 className="text-2xl font-display font-bold text-charcoal">
             {isNew ? "Create New Post" : "Edit Post"}
           </h1>
         </div>
@@ -159,11 +159,11 @@ export default function BlogFormPage() {
           <label className="flex items-center gap-2 cursor-pointer">
             <input
               type="checkbox"
-              className="w-4 h-4 text-gold rounded border-gray-300 focus:ring-gold"
+              className="w-4 h-4 text-corporate rounded border-gray-300 focus:ring-rust"
               checked={formData.published}
               onChange={(e) => setFormData({ ...formData, published: e.target.checked })}
             />
-            <span className="text-sm font-semibold text-navy">Publish immediately</span>
+            <span className="text-sm font-semibold text-charcoal">Publish immediately</span>
           </label>
 
           <button type="submit" disabled={saving} className="btn-navy py-2 px-6">

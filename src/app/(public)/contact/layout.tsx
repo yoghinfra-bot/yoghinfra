@@ -1,8 +1,8 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Angel Metal & Alloys | Get Quote | Ahmedabad +91 9974334455",
-  description: "Get in touch with Angel Metal & Alloys. Request a quote or reach out for technical inquiries regarding our stainless steel/carbon steel flanges and pipe fittings.",
+  title: "Contact YOGH INFRA | Get Quote | Ahmedabad +91 9662679224",
+  description: "Get in touch with YOGH INFRA. Request a quote or reach out for technical inquiries regarding our stainless steel/carbon steel flanges and pipe fittings.",
   alternates: { canonical: "/contact" },
 };
 

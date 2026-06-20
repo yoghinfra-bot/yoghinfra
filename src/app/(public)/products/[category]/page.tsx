@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!cat) return {};
   
   return {
-    title: `${cat.label} Manufacturer & Exporter in India | Angel Metal`,
+    title: `${cat.label} Manufacturer & Exporter in India | Yogh Infra`,
     description: cat.description,
     alternates: { canonical: `/products/${params.category}` },
   };
@@ -52,17 +52,17 @@ export default async function CategoryPage({ params }: Props) {
 
       <section className="bg-gradient-navy py-16">
         <div className="section-container">
-          <nav className="flex items-center gap-2 text-silver/60 text-xs mb-6 overflow-x-auto whitespace-nowrap">
-            <Link href="/" className="hover:text-gold transition-colors">Home</Link>
+          <nav className="flex items-center gap-2 text-chrome-dark/60 text-xs mb-6 overflow-x-auto whitespace-nowrap">
+            <Link href="/" className="hover:text-corporate transition-colors">Home</Link>
             <ChevronRight size={12} />
-            <Link href="/products" className="hover:text-gold transition-colors">Products</Link>
+            <Link href="/products" className="hover:text-corporate transition-colors">Products</Link>
             <ChevronRight size={12} />
-            <span className="text-gold">{category.label}</span>
+            <span className="text-corporate">{category.label}</span>
           </nav>
           
           <div className="max-w-3xl">
             <h1 className="section-heading-white mb-4">{category.label}</h1>
-            <p className="text-silver/80 text-lg leading-relaxed">{category.description}</p>
+            <p className="text-chrome-dark/80 text-lg leading-relaxed">{category.description}</p>
           </div>
         </div>
       </section>
@@ -77,7 +77,7 @@ export default async function CategoryPage({ params }: Props) {
             </div>
             <Link
               href="/products"
-              className="flex-shrink-0 px-4 py-1.5 rounded-full text-xs font-medium text-gray-600 hover:bg-brand-bg hover:text-gold transition-colors border border-gray-200"
+              className="flex-shrink-0 px-4 py-1.5 rounded-full text-xs font-medium text-gray-600 hover:bg-gray-50 hover:text-corporate transition-colors border border-gray-200"
             >
               All
             </Link>
@@ -87,8 +87,8 @@ export default async function CategoryPage({ params }: Props) {
                 href={`/products/${cat.slug}`}
                 className={`flex-shrink-0 px-4 py-1.5 rounded-full text-xs font-semibold border ${
                   cat.slug === params.category 
-                    ? "bg-navy text-white border-navy" 
-                    : "text-gray-600 hover:bg-brand-bg hover:text-gold border-gray-200"
+                    ? "bg-pearl text-charcoal border-slate-900" 
+                    : "text-gray-600 hover:bg-gray-50 hover:text-corporate border-gray-200"
                 } transition-colors`}
               >
                 {cat.shortLabel}
@@ -98,7 +98,7 @@ export default async function CategoryPage({ params }: Props) {
         </div>
       </div>
 
-      <section className="py-16 bg-brand-bg min-h-screen">
+      <section className="py-16 bg-gray-50 min-h-screen">
         <div className="section-container">
           {products?.length ? (
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
@@ -113,17 +113,17 @@ export default async function CategoryPage({ params }: Props) {
                       // eslint-disable-next-line @next/next/no-img-element
                       <img src={product.primary_image_url} alt={product.name} className="w-full h-full object-contain mix-blend-multiply p-4 group-hover:scale-105 transition-transform duration-500" />
                     ) : (
-                      <span className="text-navy/20 font-display font-black text-3xl">SS/Carbon Steel</span>
+                      <span className="text-charcoal/20 font-display font-black text-3xl">SS/Carbon Steel</span>
                     )}
                   </div>
                   <div className="p-5">
-                    <h3 className="font-display font-bold text-navy mb-2 group-hover:text-gold transition-colors line-clamp-2">
+                    <h3 className="font-display font-bold text-charcoal mb-2 group-hover:text-corporate transition-colors line-clamp-2">
                       {product.name}
                     </h3>
                     {product.short_description && (
                       <p className="text-gray-500 text-xs line-clamp-2 mb-3">{product.short_description}</p>
                     )}
-                    <div className="flex items-center gap-1.5 text-gold text-sm font-semibold">
+                    <div className="flex items-center gap-1.5 text-corporate text-sm font-semibold">
                       View Details <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
                     </div>
                   </div>
@@ -132,7 +132,7 @@ export default async function CategoryPage({ params }: Props) {
             </div>
           ) : (
             <div className="text-center py-20 bg-white rounded-2xl border border-gray-100 shadow-sm">
-              <h3 className="text-navy font-display font-bold text-xl mb-2">No products found</h3>
+              <h3 className="text-charcoal font-display font-bold text-xl mb-2">No products found</h3>
               <p className="text-gray-500">We are currently updating our catalog for this category.</p>
               <Link href="/contact" className="btn-navy mt-6 inline-flex">
                 Contact Sales

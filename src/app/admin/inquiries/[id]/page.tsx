@@ -38,7 +38,7 @@ export default function LeadDetailPage() {
       
       setInquiry(inqJson.data);
       setActivities(actJson.data || []);
-      setEmailSubject(`Quotation from Angel Metal & Alloys - Ref #${id.substring(0,6)}`);
+      setEmailSubject(`Quotation from YOGH INFRA - Ref #${id.substring(0,6)}`);
     } catch (err) {
       console.error(err);
     } finally {
@@ -97,7 +97,7 @@ export default function LeadDetailPage() {
         </Link>
         <div>
           <div className="flex items-center gap-3">
-            <h1 className="text-2xl font-display font-bold text-navy">{inquiry.full_name}</h1>
+            <h1 className="text-2xl font-display font-bold text-charcoal">{inquiry.full_name}</h1>
             <span className={`px-2.5 py-1 rounded-full text-xs font-bold border ${
               inquiry.priority === 'high' ? 'bg-red-50 text-red-600 border-red-200' : 'bg-gray-100 text-gray-600 border-gray-200'
             }`}>
@@ -117,20 +117,20 @@ export default function LeadDetailPage() {
         {/* COL 1: Details */}
         <div className="lg:col-span-4 space-y-6">
           <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
-            <h3 className="font-display font-bold text-navy border-b border-gray-100 pb-3 mb-4">Contact Info</h3>
+            <h3 className="font-display font-bold text-charcoal border-b border-gray-100 pb-3 mb-4">Contact Info</h3>
             <div className="space-y-4">
               <div className="flex items-start gap-3">
                 <User size={16} className="text-gray-400 mt-1" />
                 <div>
                   <div className="text-xs text-gray-500 font-semibold uppercase">Full Name</div>
-                  <div className="text-sm font-medium text-navy">{inquiry.full_name}</div>
+                  <div className="text-sm font-medium text-charcoal">{inquiry.full_name}</div>
                 </div>
               </div>
               <div className="flex items-start gap-3">
                 <Building2 size={16} className="text-gray-400 mt-1" />
                 <div>
                   <div className="text-xs text-gray-500 font-semibold uppercase">Company</div>
-                  <div className="text-sm font-medium text-navy">{inquiry.company_name || "-"}</div>
+                  <div className="text-sm font-medium text-charcoal">{inquiry.company_name || "-"}</div>
                 </div>
               </div>
               <div className="flex items-start gap-3">
@@ -144,21 +144,21 @@ export default function LeadDetailPage() {
                 <Phone size={16} className="text-gray-400 mt-1" />
                 <div>
                   <div className="text-xs text-gray-500 font-semibold uppercase">Phone</div>
-                  <div className="text-sm font-medium text-navy">{inquiry.mobile}</div>
+                  <div className="text-sm font-medium text-charcoal">{inquiry.mobile}</div>
                 </div>
               </div>
               <div className="flex items-start gap-3">
                 <MapPin size={16} className="text-gray-400 mt-1" />
                 <div>
                   <div className="text-xs text-gray-500 font-semibold uppercase">Location</div>
-                  <div className="text-sm font-medium text-navy">{inquiry.country}</div>
+                  <div className="text-sm font-medium text-charcoal">{inquiry.country}</div>
                 </div>
               </div>
             </div>
           </div>
 
           <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
-            <h3 className="font-display font-bold text-navy border-b border-gray-100 pb-3 mb-4">Management</h3>
+            <h3 className="font-display font-bold text-charcoal border-b border-gray-100 pb-3 mb-4">Management</h3>
             <div className="space-y-4">
               <div>
                 <label className="text-xs text-gray-500 font-semibold uppercase mb-1 block">Status</label>
@@ -202,15 +202,15 @@ export default function LeadDetailPage() {
           </div>
           
           <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
-            <h3 className="font-display font-bold text-navy border-b border-gray-100 pb-3 mb-4">Requirement Details</h3>
+            <h3 className="font-display font-bold text-charcoal border-b border-gray-100 pb-3 mb-4">Requirement Details</h3>
             <div className="space-y-3">
               <div>
                 <div className="text-xs text-gray-500 font-semibold uppercase">Product Category</div>
-                <div className="text-sm font-medium text-navy">{inquiry.product_category || "Not Specified"}</div>
+                <div className="text-sm font-medium text-charcoal">{inquiry.product_category || "Not Specified"}</div>
               </div>
               <div>
                 <div className="text-xs text-gray-500 font-semibold uppercase">Quantity</div>
-                <div className="text-sm font-medium text-navy">{inquiry.quantity || "Not Specified"}</div>
+                <div className="text-sm font-medium text-charcoal">{inquiry.quantity || "Not Specified"}</div>
               </div>
               <div>
                 <div className="text-xs text-gray-500 font-semibold uppercase">Notes/Specifications</div>
@@ -225,10 +225,10 @@ export default function LeadDetailPage() {
         {/* COL 2: Communication */}
         <div className="lg:col-span-4 space-y-6">
           <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
-            <h3 className="font-display font-bold text-navy border-b border-gray-100 pb-3 mb-4">Quick Actions</h3>
+            <h3 className="font-display font-bold text-charcoal border-b border-gray-100 pb-3 mb-4">Quick Actions</h3>
             <div className="grid grid-cols-2 gap-3">
               <a 
-                href={`https://wa.me/${inquiry.mobile.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hi ${inquiry.full_name}, this is regarding your inquiry with Angel Metal & Alloys...`)}`}
+                href={`https://wa.me/${inquiry.mobile.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hi ${inquiry.full_name}, this is regarding your inquiry with YOGH INFRA...`)}`}
                 target="_blank"
                 rel="noreferrer"
                 className="flex flex-col items-center justify-center gap-2 p-4 rounded-xl border border-green-200 bg-green-50 text-green-700 hover:bg-green-100 transition-colors"
@@ -247,7 +247,7 @@ export default function LeadDetailPage() {
           </div>
 
           <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
-            <h3 className="font-display font-bold text-navy border-b border-gray-100 pb-3 mb-4">Send Email Quote</h3>
+            <h3 className="font-display font-bold text-charcoal border-b border-gray-100 pb-3 mb-4">Send Email Quote</h3>
             <div className="space-y-4">
               <div>
                 <input 
@@ -285,7 +285,7 @@ export default function LeadDetailPage() {
         {/* COL 3: Activity Timeline */}
         <div className="lg:col-span-4 bg-white rounded-2xl border border-gray-200 shadow-sm flex flex-col h-[calc(100vh-120px)] sticky top-6">
           <div className="p-6 border-b border-gray-100 flex-shrink-0">
-            <h3 className="font-display font-bold text-navy">Activity Timeline</h3>
+            <h3 className="font-display font-bold text-charcoal">Activity Timeline</h3>
           </div>
           
           <div className="flex-1 overflow-y-auto p-6 space-y-6">
@@ -311,7 +311,7 @@ export default function LeadDetailPage() {
                   
                   <div className="flex-1 pb-2">
                     <div className="flex items-center justify-between mb-1">
-                      <span className="text-xs font-bold text-navy capitalize">{act.activity_type}</span>
+                      <span className="text-xs font-bold text-charcoal capitalize">{act.activity_type}</span>
                       <span className="text-[10px] text-gray-400 font-semibold">{formatDate(act.created_at)}</span>
                     </div>
                     <div className="text-sm text-gray-600 bg-gray-50 rounded-lg p-3 border border-gray-100">
@@ -345,7 +345,7 @@ export default function LeadDetailPage() {
               <button 
                 onClick={() => addActivity(noteType, noteContent)}
                 disabled={!noteContent.trim()}
-                className="btn-gold py-1.5 px-4 text-xs disabled:opacity-50"
+                className="btn-rust py-1.5 px-4 text-xs disabled:opacity-50"
               >
                 Save Activity
               </button>

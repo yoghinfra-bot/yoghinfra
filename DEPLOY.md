@@ -1,4 +1,4 @@
-# Angel Metal & Alloys — Deployment Guide
+# YOGH INFRA — Deployment Guide
 
 ## Pre-Deployment Checklist (Complete Before Deploying)
 
@@ -14,17 +14,17 @@
 ### 2. Cloudinary Setup
 - [ ] Create a free account at https://cloudinary.com
 - [ ] In **Settings → Upload → Upload presets** → click "Add upload preset"
-  - Preset name: `angel-metal-products`
+  - Preset name: `yogh-infra-products`
   - Signing mode: **Unsigned**
-  - Folder: `angel-metal/products`
+  - Folder: `yogh-infra/products`
   - Allowed formats: `jpg, jpeg, png, webp`
 - [ ] Note your **Cloud Name** from the Dashboard
 
 ### 3. Resend (Email) Setup
 - [ ] Create an account at https://resend.com
-- [ ] Add and **verify your domain** (angelmetalalloys.com) under Domains
+- [ ] Add and **verify your domain** (yoghinfra.com) under Domains
 - [ ] Create an API key and note it
-- [ ] Set `RESEND_FROM_EMAIL=inquiries@angelmetalalloys.com`
+- [ ] Set `RESEND_FROM_EMAIL=yoghinfra@gmail.com`
 
 ### 4. Generate Strong JWT Secret
 Run this command locally and copy the output:
@@ -71,15 +71,15 @@ vercel --prod
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase public anon key | `eyJ...` |
 | `SUPABASE_SERVICE_ROLE_KEY` | Supabase service role key (server only) | `eyJ...` |
 | `NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME` | Cloudinary cloud name | `doudwrrwz` |
-| `NEXT_PUBLIC_CLOUDINARY_UPLOAD_PRESET` | Upload preset name | `angel-metal-products` |
+| `NEXT_PUBLIC_CLOUDINARY_UPLOAD_PRESET` | Upload preset name | `yogh-infra-products` |
 | `CLOUDINARY_API_KEY` | Cloudinary API key | `915252968...` |
 | `CLOUDINARY_API_SECRET` | Cloudinary API secret | `__uiW2Q...` |
 | `RESEND_API_KEY` | Resend email API key | `re_...` |
-| `RESEND_FROM_EMAIL` | Verified sender email | `inquiries@angelmetalalloys.com` |
-| `INQUIRY_NOTIFICATION_EMAIL` | Admin notification recipient | `info@angelalloys.com` |
+| `RESEND_FROM_EMAIL` | Verified sender email | `yoghinfra@gmail.com` |
+| `INQUIRY_NOTIFICATION_EMAIL` | Admin notification recipient | `info@yoghinfra.com` |
 | `ADMIN_SECRET_PASSWORD` | Admin portal master password | `AngelMetal2026!` |
 | `JWT_SECRET` | 64-char random hex for JWT signing | `4be1b6c4...` |
-| `NEXT_PUBLIC_SITE_URL` | Production site URL | `https://www.angelmetalalloys.com` |
+| `NEXT_PUBLIC_SITE_URL` | Production site URL | `https://www.yoghinfra.com` |
 
 ---
 
@@ -87,8 +87,8 @@ vercel --prod
 
 ### Add Domain in Vercel
 - [ ] Go to Vercel Dashboard → Project → **Settings → Domains**
-- [ ] Add: `angelmetalalloys.com`
-- [ ] Add: `www.angelmetalalloys.com`
+- [ ] Add: `yoghinfra.com`
+- [ ] Add: `www.yoghinfra.com`
 
 ### DNS Records at Your Domain Registrar
 
@@ -104,12 +104,12 @@ vercel --prod
 ## Post-Deployment Verification Checklist
 
 ### Public Site
-- [ ] Visit `https://www.angelmetalalloys.com` — homepage loads with video hero ✓
+- [ ] Visit `https://www.yoghinfra.com` — homepage loads with video hero ✓
 - [ ] Visit `/products` — product catalog renders with images ✓
 - [ ] Visit `/products/ss-flanges` — product detail page loads ✓
 - [ ] Visit `/contact` — contact form renders ✓
 - [ ] Submit a test inquiry on `/contact` — success message shows ✓
-- [ ] Admin receives notification email at `info@angelalloys.com` ✓
+- [ ] Admin receives notification email at `info@yoghinfra.com` ✓
 - [ ] Customer receives auto-reply email ✓
 - [ ] Visit `/request-quote` — quote form works ✓
 - [ ] Visit `/sitemap.xml` — XML sitemap renders ✓
@@ -130,8 +130,8 @@ vercel --prod
 - [ ] Run Lighthouse audit → Target: **90+ all categories**
 - [ ] Submit sitemap to **Google Search Console**:
   - Go to https://search.google.com/search-console
-  - Add property: `https://www.angelmetalalloys.com`
-  - Submit sitemap: `https://www.angelmetalalloys.com/sitemap.xml`
+  - Add property: `https://www.yoghinfra.com`
+  - Submit sitemap: `https://www.yoghinfra.com/sitemap.xml`
 - [ ] Set up **Google Analytics 4**:
   - Create GA4 property at https://analytics.google.com
   - Add tracking ID to `src/app/layout.tsx`

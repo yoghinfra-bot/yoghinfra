@@ -3,9 +3,9 @@ import Link from "next/link";
 import { Shield, CheckCircle2, Award, FileText, ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Quality Policy & Certifications | Angel Metal & Alloys",
+  title: "Quality Policy & Certifications | YOGH INFRA",
   description:
-    "Angel Metal & Alloys maintains ISO 9001:2015 quality standards. Learn about our testing methods, certifications, MTC documentation, and third-party inspection capabilities.",
+    "YOGH INFRA maintains ISO 9001:2015 quality standards. Learn about our testing methods, certifications, MTC documentation, and third-party inspection capabilities.",
   alternates: { canonical: "/quality" },
 };
 
@@ -49,33 +49,33 @@ export default function QualityPage() {
           <h1 className="section-heading-white mb-4">
             Quality <span className="text-gradient-gold">Assurance</span>
           </h1>
-          <p className="text-silver/70 text-lg max-w-2xl">
-            Every product from Angel Metal & Alloys undergoes rigorous quality control. 
+          <p className="text-chrome-dark/70 text-lg max-w-2xl">
+            Every product from YOGH INFRA undergoes rigorous quality control. 
             Our ISO 9001:2015 certified processes ensure consistent excellence across all 500+ SKUs.
           </p>
         </div>
       </section>
 
-      <div className="py-20 bg-brand-bg">
+      <div className="py-20 bg-gray-50">
         <div className="section-container">
           {/* Certifications */}
           <div className="mb-20">
             <div className="section-tag">
-              <span className="w-8 h-0.5 bg-gold" />
+              <span className="w-8 h-0.5 bg-corporate" />
               Certifications
             </div>
             <h2 className="section-heading mb-10">International Quality Standards</h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {certifications.map((cert) => (
                 <div key={cert.code}
-                  className="bg-white border border-gray-100 rounded-2xl p-6 hover:border-gold/30 hover:shadow-card-hover transition-all group">
-                  <div className="w-12 h-12 rounded-xl bg-navy flex items-center justify-center mb-4 group-hover:bg-gold transition-colors">
-                    <Shield size={20} className="text-gold group-hover:text-white transition-colors" />
+                  className="bg-white border border-gray-100 rounded-2xl p-6 hover:border-corporate/30 hover:shadow-card-hover transition-all group">
+                  <div className="w-12 h-12 rounded-xl bg-pearl flex items-center justify-center mb-4 group-hover:bg-corporate transition-colors">
+                    <Shield size={20} className="text-corporate group-hover:text-charcoal transition-colors" />
                   </div>
-                  <div className="font-display font-bold text-navy text-lg mb-0.5 group-hover:text-gold transition-colors">
+                  <div className="font-display font-bold text-charcoal text-lg mb-0.5 group-hover:text-corporate transition-colors">
                     {cert.title}
                   </div>
-                  <div className="text-gold/70 text-xs font-semibold mb-3">{cert.body}</div>
+                  <div className="text-corporate/70 text-xs font-semibold mb-3">{cert.body}</div>
                   <p className="text-gray-500 text-sm leading-relaxed">{cert.desc}</p>
                 </div>
               ))}
@@ -85,16 +85,16 @@ export default function QualityPage() {
           {/* Testing Methods */}
           <div className="mb-20 bg-white rounded-3xl p-8 lg:p-12 border border-gray-100">
             <div className="section-tag">
-              <span className="w-8 h-0.5 bg-gold" />
+              <span className="w-8 h-0.5 bg-corporate" />
               Testing & Inspection
             </div>
             <h2 className="section-heading mb-8">Testing Procedures</h2>
             <div className="grid sm:grid-cols-2 gap-4">
               {testingMethods.map((method) => (
-                <div key={method.name} className="flex gap-4 p-4 rounded-xl hover:bg-brand-bg transition-colors">
-                  <CheckCircle2 size={18} className="text-gold flex-shrink-0 mt-0.5" />
+                <div key={method.name} className="flex gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors">
+                  <CheckCircle2 size={18} className="text-corporate flex-shrink-0 mt-0.5" />
                   <div>
-                    <h4 className="font-semibold text-navy text-sm mb-1">{method.name}</h4>
+                    <h4 className="font-semibold text-charcoal text-sm mb-1">{method.name}</h4>
                     <p className="text-gray-500 text-xs leading-relaxed">{method.desc}</p>
                   </div>
                 </div>
@@ -104,23 +104,23 @@ export default function QualityPage() {
 
           {/* Documentation */}
           <div className="grid lg:grid-cols-2 gap-8 mb-20">
-            <div className="bg-navy rounded-2xl p-8 relative overflow-hidden">
+            <div className="bg-pearl rounded-2xl p-8 relative overflow-hidden">
               <div className="absolute inset-0 hero-grid opacity-20" />
               <div className="relative">
-                <div className="w-12 h-12 rounded-xl bg-gold/20 flex items-center justify-center mb-4">
-                  <FileText size={22} className="text-gold" />
+                <div className="w-12 h-12 rounded-xl bg-corporate/20 flex items-center justify-center mb-4">
+                  <FileText size={22} className="text-corporate" />
                 </div>
-                <h3 className="font-display font-bold text-white text-xl mb-4">
+                <h3 className="font-display font-bold text-charcoal text-xl mb-4">
                   Mill Test Certificates (MTC)
                 </h3>
-                <p className="text-silver/70 text-sm leading-relaxed mb-4">
+                <p className="text-chrome-dark/70 text-sm leading-relaxed mb-4">
                   Every shipment includes MTC / EN 10204 3.1 test certificates from the original mill, 
                   certifying chemical composition, mechanical properties, and heat/lot number traceability.
                 </p>
                 <div className="space-y-2">
                   {["Chemical composition analysis", "Tensile & yield strength values", "Elongation & hardness data", "Heat/lot number traceability"].map((item) => (
-                    <div key={item} className="flex items-center gap-2 text-silver/80 text-xs">
-                      <CheckCircle2 size={12} className="text-gold" />
+                    <div key={item} className="flex items-center gap-2 text-chrome-dark/80 text-xs">
+                      <CheckCircle2 size={12} className="text-corporate" />
                       {item}
                     </div>
                   ))}
@@ -129,10 +129,10 @@ export default function QualityPage() {
             </div>
 
             <div className="bg-white border border-gray-100 rounded-2xl p-8">
-              <div className="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center mb-4">
-                <Award size={22} className="text-gold" />
+              <div className="w-12 h-12 rounded-xl bg-corporate/10 flex items-center justify-center mb-4">
+                <Award size={22} className="text-corporate" />
               </div>
-              <h3 className="font-display font-bold text-navy text-xl mb-4">
+              <h3 className="font-display font-bold text-charcoal text-xl mb-4">
                 Third-Party Inspection
               </h3>
               <p className="text-gray-500 text-sm leading-relaxed mb-4">
@@ -150,14 +150,14 @@ export default function QualityPage() {
           {/* Packing */}
           <div className="bg-white border border-gray-100 rounded-2xl p-8">
             <div className="section-tag">
-              <span className="w-8 h-0.5 bg-gold" />
+              <span className="w-8 h-0.5 bg-corporate" />
               Packing & Marking
             </div>
             <h2 className="section-heading mb-6">Export Packing Standards</h2>
             <div className="grid sm:grid-cols-2 gap-3">
               {packingStandards.map((item) => (
                 <div key={item} className="flex items-start gap-3 text-sm text-gray-600">
-                  <CheckCircle2 size={15} className="text-gold flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 size={15} className="text-corporate flex-shrink-0 mt-0.5" />
                   {item}
                 </div>
               ))}
@@ -166,7 +166,7 @@ export default function QualityPage() {
 
           {/* CTA */}
           <div className="mt-12 text-center">
-            <Link href="/request-quote" className="btn-gold inline-flex">
+            <Link href="/request-quote" className="btn-rust inline-flex">
               Request Quote with MTC <ArrowRight size={16} />
             </Link>
           </div>

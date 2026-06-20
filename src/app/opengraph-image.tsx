@@ -3,7 +3,7 @@ import { ImageResponse } from 'next/og';
 export const runtime = 'edge';
 
 // Image metadata
-export const alt = 'Angel Metal & Alloys';
+export const alt = 'YOGH INFRA';
 export const size = {
   width: 1200,
   height: 630,
@@ -51,7 +51,7 @@ export default async function Image() {
           </div>
           
           <div style={{ fontSize: 64, fontWeight: 'bold', color: 'white', marginBottom: '20px', textAlign: 'center' }}>
-            ANGEL METAL <span style={{ color: '#cda85c' }}>&amp; ALLOYS</span>
+            Yogh Infra <span style={{ color: '#cda85c' }}>&amp; ALLOYS</span>
           </div>
           
           <div style={{ fontSize: 32, color: '#94a3b8', textAlign: 'center', maxWidth: '800px', lineHeight: 1.4 }}>

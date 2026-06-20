@@ -56,7 +56,7 @@ export default function TrustBar() {
                   <Icon size={22} />
                 </div>
                 <div>
-                  <div className="font-display font-bold text-navy text-sm mb-0.5">
+                  <div className="font-display font-bold text-charcoal text-sm mb-0.5">
                     {item.title}
                   </div>
                   <div className="text-gray-500 text-xs font-medium">

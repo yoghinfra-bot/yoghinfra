@@ -4,8 +4,8 @@ import Image from "next/image";
 import { createPublicClient } from "@/lib/supabase/server";
 
 export const metadata: Metadata = {
-  title: "Blog | Angel Metal & Alloys",
-  description: "Read the latest news, technical articles, and updates from Angel Metal & Alloys.",
+  title: "Blog | YOGH INFRA",
+  description: "Read the latest news, technical articles, and updates from YOGH INFRA.",
 };
 
 export const revalidate = 3600;
@@ -21,7 +21,7 @@ export default async function BlogPage() {
   return (
     <>
       {/* Professional Corporate Hero */}
-      <section className="py-24 border-b border-gold/20 relative overflow-hidden">
+      <section className="py-24 border-b border-corporate/20 relative overflow-hidden">
         {/* Background Image */}
         <div className="absolute inset-0 z-0">
           <Image 
@@ -36,10 +36,10 @@ export default async function BlogPage() {
 
         <div className="section-container relative z-10">
           <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl font-display font-bold text-white mb-6">
-              Technical <span className="text-gold">Insights</span>
+            <h1 className="text-4xl md:text-5xl font-display font-bold text-charcoal mb-6">
+              Technical <span className="text-corporate">Insights</span>
             </h1>
-            <p className="text-silver/90 text-lg leading-relaxed">
+            <p className="text-chrome-dark/90 text-lg leading-relaxed">
               Expert guides, engineering resources, and material selection criteria for stainless steel/carbon steel pipe fittings, flanges, and industrial components.
             </p>
           </div>
@@ -51,7 +51,7 @@ export default async function BlogPage() {
         <div className="section-container">
           {!posts || posts.length === 0 ? (
             <div className="text-center py-16 bg-white border border-gray-200 shadow-sm">
-              <h3 className="font-bold text-navy text-xl">No articles available</h3>
+              <h3 className="font-bold text-charcoal text-xl">No articles available</h3>
               <p className="text-gray-500 mt-2">Check back soon for new technical content.</p>
             </div>
           ) : (
@@ -66,19 +66,19 @@ export default async function BlogPage() {
                       <img src={post.cover_image} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center text-gray-400 bg-gray-50">
-                        <span className="font-display font-bold text-xl">Angel Metal</span>
+                        <span className="font-display font-bold text-xl">Yogh Infra</span>
                       </div>
                     )}
                   </div>
                   
                   <div className="p-6 flex flex-col flex-grow">
                     <div className="flex items-center gap-3 text-xs text-gray-500 uppercase tracking-wide font-semibold mb-3">
-                      <span className="text-navy">{new Date(post.created_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}</span>
+                      <span className="text-charcoal">{new Date(post.created_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}</span>
                       <span>•</span>
                       <span>{readTime} min read</span>
                     </div>
                     
-                    <h2 className="font-bold text-navy text-xl leading-snug mb-3 group-hover:text-gold transition-colors">
+                    <h2 className="font-bold text-charcoal text-xl leading-snug mb-3 group-hover:text-corporate transition-colors">
                       {post.title}
                     </h2>
                     
@@ -86,7 +86,7 @@ export default async function BlogPage() {
                       {post.excerpt}
                     </p>
                     
-                    <div className="text-gold font-bold text-sm flex items-center uppercase tracking-wide mt-auto">
+                    <div className="text-corporate font-bold text-sm flex items-center uppercase tracking-wide mt-auto">
                       Read Article 
                       <span className="ml-2 transition-transform group-hover:translate-x-1">→</span>
                     </div>

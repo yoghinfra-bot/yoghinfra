@@ -62,11 +62,11 @@ export default function ProductInquiryForm({ product }: Props) {
         <div className="w-16 h-16 rounded-full bg-green-500/10 flex items-center justify-center mx-auto mb-4">
           <CheckCircle2 size={32} className="text-green-500" />
         </div>
-        <h3 className="font-display font-bold text-navy text-xl mb-2">Inquiry Sent Successfully!</h3>
+        <h3 className="font-display font-bold text-charcoal text-xl mb-2">Inquiry Sent Successfully!</h3>
         <p className="text-gray-500 text-sm mb-6">
           Thank you for your interest in {product.name}. Our sales team will get back to you with a quote within 4 business hours.
         </p>
-        <button onClick={() => setStatus("idle")} className="text-gold font-semibold text-sm hover:underline">
+        <button onClick={() => setStatus("idle")} className="text-corporate font-semibold text-sm hover:underline">
           Send another inquiry
         </button>
       </div>
@@ -76,7 +76,7 @@ export default function ProductInquiryForm({ product }: Props) {
   return (
     <div className="bg-white rounded-3xl p-6 sm:p-8 border border-gray-200 shadow-xl shadow-navy/5">
       <div className="mb-6">
-        <h3 className="font-display font-bold text-navy text-xl">Request a Quote</h3>
+        <h3 className="font-display font-bold text-charcoal text-xl">Request a Quote</h3>
         <p className="text-gray-500 text-sm mt-1">Get pricing for {product.name}</p>
       </div>
 

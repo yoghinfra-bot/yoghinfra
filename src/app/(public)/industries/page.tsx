@@ -7,7 +7,7 @@ import { Flame, FlaskConical, Droplets, Zap, Microscope, Anchor, UtensilsCrossed
 export const metadata: Metadata = {
   title: "Industries Served | SS/Carbon Steel Pipe Fittings for Oil & Gas, Petrochemical, Power & More",
   description:
-    "Angel Metal & Alloys supplies SS/Carbon Steel pipe fittings and flanges to Oil & Gas, Petrochemical, Water Treatment, Power Generation, Pharmaceutical, Dairy Processing, and Food & Beverage industries.",
+    "YOGH INFRA supplies SS/Carbon Steel pipe fittings and flanges to Oil & Gas, Petrochemical, Water Treatment, Power Generation, Pharmaceutical, Dairy Processing, and Food & Beverage industries.",
   alternates: { canonical: "/industries" },
 };
 
@@ -90,14 +90,14 @@ export default function IndustriesPage() {
           <h1 className="section-heading-white mb-4">
             Industries We <span className="text-gradient-gold">Serve</span>
           </h1>
-          <p className="text-silver/80 text-lg max-w-2xl leading-relaxed">
-            Angel Metal & Alloys supplies critical SS/Carbon Steel pipe fittings, flanges, and forged 
+          <p className="text-chrome-dark/80 text-lg max-w-2xl leading-relaxed">
+            YOGH INFRA supplies critical SS/Carbon Steel pipe fittings, flanges, and forged 
             components to the world&apos;s most demanding industrial sectors.
           </p>
         </div>
       </section>
 
-      <div className="py-20 bg-brand-bg">
+      <div className="py-20 bg-gray-50">
         <div className="section-container space-y-16">
           {INDUSTRIES.map((industry, idx) => {
             const Icon = iconMap[industry.icon] ?? Flame;
@@ -117,7 +117,7 @@ export default function IndustriesPage() {
                   >
                     <Icon size={26} style={{ color: industry.color === "#0a1628" ? "#d4922a" : industry.color }} />
                   </div>
-                  <h2 className="text-2xl lg:text-3xl font-display font-bold text-navy mb-4">
+                  <h2 className="text-2xl lg:text-3xl font-display font-bold text-charcoal mb-4">
                     SS/Carbon Steel Fittings for{" "}
                     <span className="text-gradient-gold">{industry.name}</span>
                   </h2>
@@ -158,7 +158,7 @@ export default function IndustriesPage() {
                     </div>
                   )}
 
-                  <Link href="/request-quote" className="btn-gold mt-6 inline-flex">
+                  <Link href="/request-quote" className="btn-rust mt-6 inline-flex">
                     Get Quote for {industry.name} <ArrowRight size={15} />
                   </Link>
                 </div>

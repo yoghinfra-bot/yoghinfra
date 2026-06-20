@@ -6,8 +6,8 @@ const features = [
     title: "ISO Certified Quality",
     description:
       "Every batch comes with material test certificates (MTC). All products conform to ASTM, ASME, and EN international standards.",
-    color: "text-gold",
-    bg: "bg-gold/10",
+    color: "text-corporate",
+    bg: "bg-corporate/10",
   },
   {
     icon: Globe,
@@ -22,8 +22,8 @@ const features = [
     title: "On-Time Delivery",
     description:
       "Efficient production scheduling ensures timely dispatch. Air, sea, and road freight options available worldwide.",
-    color: "text-gold",
-    bg: "bg-gold/10",
+    color: "text-corporate",
+    bg: "bg-corporate/10",
   },
   {
     icon: FlaskConical,
@@ -38,8 +38,8 @@ const features = [
     title: "15–20 MT/Month Capacity",
     description:
       "In-house manufacturing at Sumel 6 Industrial Park, Ahmedabad with modern CNC machinery and quality control.",
-    color: "text-gold",
-    bg: "bg-gold/10",
+    color: "text-corporate",
+    bg: "bg-corporate/10",
   },
   {
     icon: Truck,
@@ -54,8 +54,8 @@ const features = [
     title: "Dedicated Support",
     description:
       "Responsive technical team for grade selection, standards guidance, and post-shipment support.",
-    color: "text-gold",
-    bg: "bg-gold/10",
+    color: "text-corporate",
+    bg: "bg-corporate/10",
   },
   {
     icon: CheckCircle2,
@@ -69,18 +69,18 @@ const features = [
 
 export default function WhyChooseUs() {
   return (
-    <section id="why-us" className="py-24 bg-brand-bg">
+    <section id="why-us" className="py-24 bg-gray-50">
       <div className="section-container">
         {/* Header */}
         <div className="text-center mb-16">
           <div className="section-tag justify-center">
-            <span className="w-8 h-0.5 bg-gold" />
+            <span className="w-8 h-0.5 bg-corporate" />
             Why Choose Us
-            <span className="w-8 h-0.5 bg-gold" />
+            <span className="w-8 h-0.5 bg-corporate" />
           </div>
           <h2 className="section-heading mb-4">
             The{" "}
-            <span className="text-gradient-gold">Angel Metal</span> Advantage
+            <span className="text-gradient-gold">Yogh Infra</span> Advantage
           </h2>
           <p className="section-desc mx-auto text-center">
             17 years of manufacturing excellence, trusted by procurement teams across 
@@ -95,12 +95,12 @@ export default function WhyChooseUs() {
             return (
               <div
                 key={feature.title}
-                className="bg-white rounded-2xl p-6 border border-gray-100 hover:border-gold/30 hover:shadow-card-hover transition-all duration-300 group"
+                className="bg-white rounded-2xl p-6 border border-gray-100 hover:border-corporate/30 hover:shadow-card-hover transition-all duration-300 group"
               >
                 <div className={`w-12 h-12 rounded-xl ${feature.bg} flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300`}>
                   <Icon size={22} className={feature.color} />
                 </div>
-                <h3 className="font-display font-bold text-navy text-base mb-2 group-hover:text-gold transition-colors">
+                <h3 className="font-display font-bold text-charcoal text-base mb-2 group-hover:text-corporate transition-colors">
                   {feature.title}
                 </h3>
                 <p className="text-gray-500 text-sm leading-relaxed">

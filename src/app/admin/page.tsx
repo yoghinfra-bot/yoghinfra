@@ -35,7 +35,7 @@ export default function AdminDashboard() {
   if (loading || !data) {
     return (
       <div className="flex items-center justify-center min-h-[60vh]">
-        <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-navy"></div>
+        <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-slate-900"></div>
       </div>
     );
   }
@@ -47,7 +47,7 @@ export default function AdminDashboard() {
     { title: "New This Week", value: stats.newThisWeek, icon: TrendingUp, color: "text-green-500", bg: "bg-green-500/10" },
     { title: "Quotes Sent (Month)", value: stats.quotesSent, icon: Send, color: "text-purple-500", bg: "bg-purple-500/10" },
     { title: "Export Leads (Month)", value: stats.exportLeads, icon: Globe, color: "text-indigo-500", bg: "bg-indigo-500/10" },
-    { title: "Won Deals (Month)", value: stats.wonDeals, icon: Trophy, color: "text-gold", bg: "bg-gold/10" },
+    { title: "Won Deals (Month)", value: stats.wonDeals, icon: Trophy, color: "text-corporate", bg: "bg-corporate/10" },
     { title: "Pending Follow-ups", value: stats.pendingFollowUps, icon: Clock, color: "text-red-500", bg: "bg-red-500/10", alert: stats.pendingFollowUps > 0 },
   ];
 
@@ -55,8 +55,8 @@ export default function AdminDashboard() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-display font-bold text-navy">Dashboard Overview</h1>
-          <p className="text-gray-500 text-sm mt-1">Real-time CRM metrics and lead analytics.</p>
+          <h1 className="text-3xl font-display font-black text-charcoal tracking-tight">Dashboard Overview</h1>
+          <p className="text-slate-500 text-sm mt-1 font-medium">Real-time CRM metrics and lead analytics.</p>
         </div>
         <Link href="/admin/inquiries/new" className="btn-navy py-2 px-4 text-sm">
           + Add Manual Lead
@@ -64,20 +64,21 @@ export default function AdminDashboard() {
       </div>
 
       {/* Stats Cards */}
-      <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4">
+      <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-5">
         {statCards.map((card, idx) => {
           const Icon = card.icon;
           return (
-            <div key={idx} className={`bg-white rounded-2xl p-4 border shadow-sm ${card.alert ? 'border-red-200 shadow-red-500/5' : 'border-gray-100'}`}>
-              <div className="flex items-center gap-3 mb-3">
-                <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${card.bg} ${card.color}`}>
-                  <Icon size={16} />
+            <div key={idx} className={`relative overflow-hidden bg-white rounded-2xl p-5 border ${card.alert ? 'border-red-200 shadow-red-500/10' : 'border-slate-200'} shadow-sm hover:shadow-md transition-shadow`}>
+              {card.alert && <div className="absolute top-0 left-0 w-full h-1 bg-red-500" />}
+              <div className="flex items-center gap-3 mb-4">
+                <div className={`w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 ${card.bg} ${card.color} ring-1 ring-inset ring-black/5`}>
+                  <Icon size={18} strokeWidth={2.5} />
                 </div>
-                <h3 className="text-gray-500 text-xs font-semibold uppercase tracking-wider line-clamp-1" title={card.title}>
+                <h3 className="text-slate-500 text-[11px] font-bold uppercase tracking-widest line-clamp-2 leading-tight" title={card.title}>
                   {card.title}
                 </h3>
               </div>
-              <div className={`text-3xl font-display font-bold ${card.alert ? 'text-red-500' : 'text-navy'}`}>
+              <div className={`text-4xl font-display font-black tracking-tight ${card.alert ? 'text-red-600' : 'text-charcoal'}`}>
                 {card.value}
               </div>
             </div>
@@ -88,10 +89,12 @@ export default function AdminDashboard() {
       {/* Charts Row */}
       <div className="grid lg:grid-cols-3 gap-6">
         {/* Monthly Trend */}
-        <div className="lg:col-span-2 bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
-          <div className="flex items-center justify-between mb-6">
-            <h3 className="font-display font-bold text-navy">Inquiries Trend (6 Months)</h3>
-            <Activity size={18} className="text-gray-400" />
+        <div className="lg:col-span-2 bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div className="flex items-center justify-between mb-8">
+            <h3 className="font-display text-lg font-bold text-charcoal">Inquiries Trend (6 Months)</h3>
+            <div className="p-2 bg-slate-50 rounded-lg border border-slate-100">
+              <Activity size={18} className="text-slate-400" />
+            </div>
           </div>
           <div className="h-[300px]">
             <ResponsiveContainer width="100%" height="100%">
@@ -107,8 +110,8 @@ export default function AdminDashboard() {
         </div>
 
         {/* Product Category Mix */}
-        <div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
-          <h3 className="font-display font-bold text-navy mb-6">Product Interest</h3>
+        <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <h3 className="font-display text-lg font-bold text-charcoal mb-6">Product Interest</h3>
           <div className="h-[300px]">
             <ResponsiveContainer width="100%" height="100%">
               <PieChart>
@@ -141,47 +144,47 @@ export default function AdminDashboard() {
       </div>
 
       {/* Recent Inquiries Table */}
-      <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-        <div className="p-6 border-b border-gray-100 flex items-center justify-between">
-          <h3 className="font-display font-bold text-navy">Recent Inquiries</h3>
-          <Link href="/admin/inquiries" className="text-sm font-semibold text-gold hover:underline flex items-center gap-1">
+      <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <div className="px-6 py-5 border-b border-slate-200 flex items-center justify-between bg-white">
+          <h3 className="font-display text-lg font-bold text-charcoal">Recent Inquiries</h3>
+          <Link href="/admin/inquiries" className="text-sm font-bold text-corporate hover:text-corporate-dark transition-colors flex items-center gap-1.5 bg-blue-50 hover:bg-blue-100 px-3 py-1.5 rounded-lg">
             View All <ArrowRight size={14} />
           </Link>
         </div>
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
-            <thead className="bg-gray-50 text-xs text-gray-500 uppercase font-semibold">
+            <thead className="bg-slate-50 text-xs text-slate-500 uppercase tracking-wider font-bold border-b border-slate-200">
               <tr>
-                <th className="px-6 py-3">Date</th>
-                <th className="px-6 py-3">Contact</th>
-                <th className="px-6 py-3">Product</th>
-                <th className="px-6 py-3">Location</th>
-                <th className="px-6 py-3">Status</th>
-                <th className="px-6 py-3">Action</th>
+                <th className="px-6 py-4">Date</th>
+                <th className="px-6 py-4">Contact</th>
+                <th className="px-6 py-4">Product</th>
+                <th className="px-6 py-4">Location</th>
+                <th className="px-6 py-4">Status</th>
+                <th className="px-6 py-4">Action</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-gray-100">
+            <tbody className="divide-y divide-slate-100">
               {recent.map((inq: any) => (
-                <tr key={inq.id} className="hover:bg-gray-50 transition-colors">
-                  <td className="px-6 py-4 text-gray-500 whitespace-nowrap">{formatDate(inq.created_at)}</td>
+                <tr key={inq.id} className="hover:bg-slate-50/80 transition-colors group">
+                  <td className="px-6 py-4 text-slate-500 whitespace-nowrap">{formatDate(inq.created_at)}</td>
                   <td className="px-6 py-4">
-                    <div className="font-semibold text-navy">{inq.full_name}</div>
-                    {inq.company_name && <div className="text-xs text-gray-500">{inq.company_name}</div>}
+                    <div className="font-bold text-charcoal">{inq.full_name}</div>
+                    {inq.company_name && <div className="text-xs text-slate-500 font-medium">{inq.company_name}</div>}
                   </td>
-                  <td className="px-6 py-4 text-gray-600">{inq.product_category || "General"}</td>
-                  <td className="px-6 py-4 text-gray-600">{inq.country}</td>
+                  <td className="px-6 py-4 text-slate-600 font-medium">{inq.product_category || "General"}</td>
+                  <td className="px-6 py-4 text-slate-600">{inq.country}</td>
                   <td className="px-6 py-4">
-                    <span className={`px-2.5 py-1 rounded-full text-xs font-semibold border ${
-                      inq.status === 'new' ? 'bg-gold/10 text-gold border-gold/30' :
-                      inq.status === 'quoted' ? 'bg-blue-50 text-blue-600 border-blue-200' :
-                      inq.status === 'won' ? 'bg-green-50 text-green-600 border-green-200' :
-                      'bg-gray-100 text-gray-600 border-gray-200'
+                    <span className={`px-3 py-1.5 rounded-full text-xs font-bold border ${
+                      inq.status === 'new' ? 'bg-blue-50 text-blue-700 border-blue-200 shadow-sm shadow-blue-100' :
+                      inq.status === 'quoted' ? 'bg-indigo-50 text-indigo-700 border-indigo-200 shadow-sm shadow-indigo-100' :
+                      inq.status === 'won' ? 'bg-green-50 text-green-700 border-green-200 shadow-sm shadow-green-100' :
+                      'bg-slate-100 text-slate-600 border-slate-200'
                     }`}>
-                      {inq.status}
+                      {inq.status.charAt(0).toUpperCase() + inq.status.slice(1)}
                     </span>
                   </td>
                   <td className="px-6 py-4">
-                    <Link href={`/admin/inquiries/${inq.id}`} className="text-gold font-semibold text-sm hover:underline">
+                    <Link href={`/admin/inquiries/${inq.id}`} className="text-corporate font-bold text-sm hover:underline opacity-0 group-hover:opacity-100 transition-opacity">
                       Review
                     </Link>
                   </td>
@@ -189,7 +192,7 @@ export default function AdminDashboard() {
               ))}
               {recent.length === 0 && (
                 <tr>
-                  <td colSpan={6} className="px-6 py-8 text-center text-gray-500">No recent inquiries found.</td>
+                  <td colSpan={6} className="px-6 py-12 text-center text-slate-500 font-medium">No recent inquiries found.</td>
                 </tr>
               )}
             </tbody>

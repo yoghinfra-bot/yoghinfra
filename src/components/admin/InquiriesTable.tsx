@@ -157,13 +157,13 @@ export default function InquiriesTable() {
               data.map((inq) => (
                 <tr key={inq.id} className="hover:bg-gray-50 transition-colors group">
                   <td className="px-6 py-4">
-                    <Link href={`/admin/inquiries/${inq.id}`} className="text-navy font-bold hover:text-gold block">
+                    <Link href={`/admin/inquiries/${inq.id}`} className="text-charcoal font-bold hover:text-corporate block">
                       #{inq.id.substring(0, 8)}
                     </Link>
                     <div className="text-xs text-gray-500 mt-1">{formatDate(inq.created_at)}</div>
                   </td>
                   <td className="px-6 py-4">
-                    <div className="font-semibold text-navy flex items-center gap-2">
+                    <div className="font-semibold text-charcoal flex items-center gap-2">
                       {inq.full_name}
                       {inq.is_export && <span className="bg-indigo-100 text-indigo-700 text-[10px] px-1.5 py-0.5 rounded font-bold">EXPORT</span>}
                     </div>
@@ -178,7 +178,7 @@ export default function InquiriesTable() {
                       value={inq.status}
                       onChange={(e) => updateStatus(inq.id, e.target.value)}
                       className={`text-xs font-semibold rounded-full px-2 py-1 border focus:outline-none focus:ring-2 ${
-                        inq.status === 'new' ? 'bg-gold/10 text-gold border-gold/30 ring-gold/20' :
+                        inq.status === 'new' ? 'bg-corporate/10 text-corporate border-corporate/30 ring-rust/20' :
                         inq.status === 'contacted' ? 'bg-blue-50 text-blue-600 border-blue-200 ring-blue-200' :
                         inq.status === 'quoted' ? 'bg-purple-50 text-purple-600 border-purple-200 ring-purple-200' :
                         inq.status === 'won' ? 'bg-green-50 text-green-600 border-green-200 ring-green-200' :
@@ -209,7 +209,7 @@ export default function InquiriesTable() {
                       <a href={`mailto:${inq.email}`} className="text-blue-600 hover:bg-blue-50 p-1.5 rounded" title="Email">
                         <Mail size={16} />
                       </a>
-                      <Link href={`/admin/inquiries/${inq.id}`} className="text-gold font-semibold text-xs border border-gold/30 hover:bg-gold/10 px-3 py-1.5 rounded-lg transition-colors">
+                      <Link href={`/admin/inquiries/${inq.id}`} className="text-corporate font-semibold text-xs border border-corporate/30 hover:bg-corporate/10 px-3 py-1.5 rounded-lg transition-colors">
                         Review
                       </Link>
                     </div>
@@ -224,7 +224,7 @@ export default function InquiriesTable() {
       {/* Pagination */}
       <div className="p-4 border-t border-gray-200 bg-gray-50 flex items-center justify-between text-sm">
         <div className="text-gray-500">
-          Showing <span className="font-semibold text-navy">{(meta.page - 1) * meta.limit + (data.length > 0 ? 1 : 0)}</span> to <span className="font-semibold text-navy">{Math.min(meta.page * meta.limit, meta.total)}</span> of <span className="font-semibold text-navy">{meta.total}</span> leads
+          Showing <span className="font-semibold text-charcoal">{(meta.page - 1) * meta.limit + (data.length > 0 ? 1 : 0)}</span> to <span className="font-semibold text-charcoal">{Math.min(meta.page * meta.limit, meta.total)}</span> of <span className="font-semibold text-charcoal">{meta.total}</span> leads
         </div>
         <div className="flex items-center gap-2">
           <button 
@@ -234,7 +234,7 @@ export default function InquiriesTable() {
           >
             <ChevronLeft size={18} />
           </button>
-          <span className="px-3 font-semibold text-navy">Page {meta.page} of {meta.totalPages}</span>
+          <span className="px-3 font-semibold text-charcoal">Page {meta.page} of {meta.totalPages}</span>
           <button 
             disabled={meta.page >= meta.totalPages}
             onClick={() => updateFilter("page", String(meta.page + 1))}

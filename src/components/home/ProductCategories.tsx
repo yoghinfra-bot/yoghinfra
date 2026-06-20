@@ -22,14 +22,14 @@ const categoryImages: Record<string, string> = {
 
 export default function ProductCategories() {
   return (
-    <section id="products" className="py-24 bg-brand-bg">
+    <section id="products" className="py-24 bg-gray-50">
       <div className="section-container">
         {/* Header */}
         <div className="text-center mb-16">
           <div className="section-tag justify-center">
-            <span className="w-8 h-0.5 bg-gold" />
+            <span className="w-8 h-0.5 bg-corporate" />
             Our Products
-            <span className="w-8 h-0.5 bg-gold" />
+            <span className="w-8 h-0.5 bg-corporate" />
           </div>
           <h2 className="section-heading mb-4">
             Complete Range of{" "}
@@ -57,7 +57,7 @@ export default function ProductCategories() {
                   <div className="absolute inset-0 hero-grid opacity-30" />
                   <div className="relative flex flex-col items-center gap-3">
                     <div className="w-16 h-16 rounded-2xl bg-white/10 backdrop-blur-sm flex items-center justify-center border border-white/20">
-                      <Icon size={32} className="text-gold" />
+                      <Icon size={32} className="text-corporate" />
                     </div>
                   </div>
                   {/* Gold accent line */}
@@ -66,13 +66,13 @@ export default function ProductCategories() {
 
                 {/* Card content */}
                 <div className="p-6">
-                  <h3 className="font-display font-bold text-navy text-lg mb-2 group-hover:text-gold transition-colors">
+                  <h3 className="font-display font-bold text-charcoal text-lg mb-2 group-hover:text-corporate transition-colors">
                     {cat.label}
                   </h3>
                   <p className="text-gray-500 text-sm leading-relaxed mb-4">
                     {cat.description}
                   </p>
-                  <div className="flex items-center gap-2 text-gold text-sm font-semibold">
+                  <div className="flex items-center gap-2 text-corporate text-sm font-semibold">
                     View Products
                     <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
                   </div>
@@ -84,7 +84,7 @@ export default function ProductCategories() {
 
         {/* View All CTA */}
         <div className="text-center mt-12">
-          <Link href="/products" className="btn-gold inline-flex">
+          <Link href="/products" className="btn-rust inline-flex">
             View All Products
             <ArrowRight size={18} />
           </Link>

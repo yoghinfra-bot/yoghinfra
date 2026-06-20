@@ -13,7 +13,7 @@ export default function StatsSection() {
   ];
 
   return (
-    <section className="bg-navy border-b border-white/10 relative z-20">
+    <section className="bg-pearl border-b border-gray-200 relative z-20">
       <div className="section-container py-12">
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
           {stats.map((stat, idx) => (
@@ -23,12 +23,12 @@ export default function StatsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.1, duration: 0.5 }}
-              className="bg-[#0f1929] border border-white/10 rounded-2xl p-6 text-center shadow-xl hover:bg-white/5 transition-colors"
+              className="bg-[#0f1929] border border-gray-200 rounded-2xl p-6 text-center shadow-xl hover:bg-white/5 transition-colors"
             >
-              <div className="text-3xl font-display font-bold text-gold mb-1">
+              <div className="text-3xl font-display font-bold text-corporate mb-1">
                 {stat.value}
               </div>
-              <div className="text-xs font-semibold text-silver/60 uppercase tracking-wider">
+              <div className="text-xs font-semibold text-chrome-dark/60 uppercase tracking-wider">
                 {stat.label}
               </div>
             </motion.div>

@@ -31,7 +31,7 @@ const BASE_STYLES = {
 };
 
 export async function sendInquiryNotification(inquiry: Inquiry) {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://angelmetalalloys.com';
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://yoghinfra.com';
   const adminLink = `${siteUrl}/admin/inquiries/${inquiry.id}`;
   const timestamp = new Date(inquiry.created_at || Date.now()).toLocaleString();
   
@@ -44,7 +44,7 @@ export async function sendInquiryNotification(inquiry: Inquiry) {
         <div style="${BASE_STYLES.container}">
           <!-- Header -->
           <div style="${BASE_STYLES.header}">
-            <img src="https://res.cloudinary.com/doudwrrwz/image/upload/q_auto/f_auto/v1779628595/lohi_j6uiop.png" alt="Angel Metal & Alloys" style="height: 48px; width: auto; margin-bottom: 15px;" />
+            <img src="https://res.cloudinary.com/doudwrrwz/image/upload/q_auto/f_auto/v1779628595/lohi_j6uiop.png" alt="YOGH INFRA" style="height: 48px; width: auto; margin-bottom: 15px;" />
           </div>
           
           <!-- Content -->
@@ -134,7 +134,7 @@ export async function sendInquiryNotification(inquiry: Inquiry) {
           
           <!-- Footer -->
           <div style="${BASE_STYLES.footer}">
-            <p style="${BASE_STYLES.footerText}">Angel Metal & Alloys Admin System<br/>This is an automated notification. Please do not reply to this email.</p>
+            <p style="${BASE_STYLES.footerText}">YOGH INFRA Admin System<br/>This is an automated notification. Please do not reply to this email.</p>
           </div>
         </div>
       </body>
@@ -143,8 +143,8 @@ export async function sendInquiryNotification(inquiry: Inquiry) {
 
   try {
     const data = await resend.emails.send({
-      from: 'Angel Metal Admin <admin@angelmetalalloys.com>', // Assuming verified domain
-      to: process.env.ADMIN_EMAIL || 'info@angelalloys.com',
+      from: 'Yogh Infra Admin <yoghinfra@gmail.com>', // Assuming verified domain
+      to: process.env.ADMIN_EMAIL || 'info@yoghinfra.com',
       subject: subject,
       html: html,
     });
@@ -156,7 +156,7 @@ export async function sendInquiryNotification(inquiry: Inquiry) {
 }
 
 export async function sendAutoReply(inquiry: Inquiry) {
-  const subject = "Thank you for your inquiry — Angel Metal & Alloys";
+  const subject = "Thank you for your inquiry — YOGH INFRA";
 
   const html = `
     <!DOCTYPE html>
@@ -165,7 +165,7 @@ export async function sendAutoReply(inquiry: Inquiry) {
         <div style="${BASE_STYLES.container}">
           <!-- Header -->
           <div style="${BASE_STYLES.header}">
-            <img src="https://res.cloudinary.com/doudwrrwz/image/upload/q_auto/f_auto/v1779628595/lohi_j6uiop.png" alt="Angel Metal & Alloys" style="height: 48px; width: auto; margin-bottom: 15px;" />
+            <img src="https://res.cloudinary.com/doudwrrwz/image/upload/q_auto/f_auto/v1779628595/lohi_j6uiop.png" alt="YOGH INFRA" style="height: 48px; width: auto; margin-bottom: 15px;" />
           </div>
           
           <!-- Content -->
@@ -173,7 +173,7 @@ export async function sendAutoReply(inquiry: Inquiry) {
             <p style="font-size: 16px; color: ${BRAND_COLORS.darkGray}; margin-top: 0;">Dear ${inquiry.full_name},</p>
             
             <p style="font-size: 15px; color: ${BRAND_COLORS.darkGray}; line-height: 1.6;">
-              Thank you for contacting Angel Metal & Alloys. We have received your inquiry regarding <strong>${inquiry.product_category}</strong> and our sales team is currently reviewing your requirements.
+              Thank you for contacting YOGH INFRA. We have received your inquiry regarding <strong>${inquiry.product_category}</strong> and our sales team is currently reviewing your requirements.
             </p>
             
             <div style="${BASE_STYLES.alertBox}; background-color: #f0f9ff; border-left-color: #0284c7;">
@@ -192,18 +192,18 @@ export async function sendAutoReply(inquiry: Inquiry) {
 
             <div style="background-color: ${BRAND_COLORS.navy}; color: white; padding: 20px; border-radius: 8px; margin-top: 35px; text-align: center;">
               <p style="margin-top: 0; font-size: 15px;">For a faster response or urgent requirements:</p>
-              <a href="https://wa.me/919974334455" style="display: inline-block; background-color: #25D366; color: white; text-decoration: none; padding: 12px 24px; border-radius: 6px; font-weight: bold; font-size: 15px; margin-top: 10px;">
-                💬 WhatsApp Us at +91 9974334455
+              <a href="https://wa.me/919662679224" style="display: inline-block; background-color: #25D366; color: white; text-decoration: none; padding: 12px 24px; border-radius: 6px; font-weight: bold; font-size: 15px; margin-top: 10px;">
+                💬 WhatsApp Us at +91 9662679224
               </a>
             </div>
           </div>
           
           <!-- Footer -->
           <div style="${BASE_STYLES.footer}">
-            <p style="${BASE_STYLES.footerText}; font-weight: bold; color: ${BRAND_COLORS.navy}; margin-bottom: 5px;">Angel Metal & Alloys</p>
+            <p style="${BASE_STYLES.footerText}; font-weight: bold; color: ${BRAND_COLORS.navy}; margin-bottom: 5px;">YOGH INFRA</p>
             <p style="${BASE_STYLES.footerText}; margin-bottom: 5px;">Manufacturer & Exporter of Stainless Steel/Carbon Steel Pipe Fittings & Flanges</p>
             <p style="${BASE_STYLES.footerText}; margin-bottom: 10px;">B-820 Sun West Bank, Opp Rajasthan Hospital, Ahmedabad – 380013, Gujarat, India</p>
-            <p style="${BASE_STYLES.footerText}; font-size: 11px;"><a href="https://angelmetalalloys.com" style="color: ${BRAND_COLORS.gold};">www.angelmetalalloys.com</a></p>
+            <p style="${BASE_STYLES.footerText}; font-size: 11px;"><a href="https://yoghinfra.com" style="color: ${BRAND_COLORS.gold};">www.yoghinfra.com</a></p>
           </div>
         </div>
       </body>
@@ -212,11 +212,11 @@ export async function sendAutoReply(inquiry: Inquiry) {
 
   try {
     const data = await resend.emails.send({
-      from: 'Angel Metal & Alloys <sales@angelmetalalloys.com>', // Verified domain address
+      from: 'YOGH INFRA <yoghinfra@gmail.com>', // Verified domain address
       to: inquiry.email,
       subject: subject,
       html: html,
-      replyTo: 'info@angelalloys.com',
+      replyTo: 'info@yoghinfra.com',
     });
     return { success: true, data };
   } catch (error) {

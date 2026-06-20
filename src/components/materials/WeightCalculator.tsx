@@ -53,12 +53,12 @@ export default function WeightCalculator() {
 
   return (
     <div className="bg-white rounded-2xl shadow-xl shadow-navy/5 border border-gray-200 overflow-hidden">
-      <div className="bg-navy p-6">
+      <div className="bg-pearl p-6">
         <div className="flex items-center gap-3">
-          <Calculator className="text-gold" />
-          <h2 className="text-white font-display font-bold text-xl">Interactive Weight Calculator</h2>
+          <Calculator className="text-corporate" />
+          <h2 className="text-charcoal font-display font-bold text-xl">Interactive Weight Calculator</h2>
         </div>
-        <p className="text-silver/60 text-sm mt-2">
+        <p className="text-chrome-dark/60 text-sm mt-2">
           Calculate the theoretical weight of stainless steel/carbon steel products (Density: 7.93 g/cm³).
         </p>
       </div>
@@ -77,7 +77,7 @@ export default function WeightCalculator() {
               onClick={() => setMode(tab.id as CalculatorMode)}
               className={`px-4 py-2 rounded-lg text-sm font-semibold transition-colors ${
                 mode === tab.id
-                  ? "bg-gold text-navy"
+                  ? "bg-corporate text-charcoal"
                   : "bg-gray-100 text-gray-600 hover:bg-gray-200"
               }`}
             >
@@ -157,7 +157,7 @@ export default function WeightCalculator() {
         <div className="bg-gradient-to-br from-navy/5 to-steel/10 rounded-xl p-6 text-center border border-gray-200">
           <div className="text-sm font-semibold text-gray-500 uppercase tracking-widest mb-2">Estimated Weight</div>
           <div className="flex items-end justify-center gap-2">
-            <span className="text-5xl font-display font-bold text-navy">{calculateWeight()}</span>
+            <span className="text-5xl font-display font-bold text-charcoal">{calculateWeight()}</span>
             <span className="text-xl text-gray-500 font-semibold mb-1">kg</span>
           </div>
           <div className="mt-4 text-xs text-gray-400">

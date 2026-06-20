@@ -15,8 +15,8 @@ export default async function AdminBlogPage() {
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-display font-bold text-navy">Blog Posts</h1>
-        <Link href="/admin/blog/new" className="btn-gold flex items-center gap-2">
+        <h1 className="text-2xl font-display font-bold text-charcoal">Blog Posts</h1>
+        <Link href="/admin/blog/new" className="btn-rust flex items-center gap-2">
           <Plus size={18} /> New Post
         </Link>
       </div>
@@ -24,7 +24,7 @@ export default async function AdminBlogPage() {
       <div className="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-left">
-            <thead className="bg-brand-bg border-b border-gray-200 text-xs uppercase font-semibold text-gray-500">
+            <thead className="bg-gray-50 border-b border-gray-200 text-xs uppercase font-semibold text-gray-500">
               <tr>
                 <th className="p-4">Title</th>
                 <th className="p-4">Author</th>
@@ -43,7 +43,7 @@ export default async function AdminBlogPage() {
               ) : (
                 posts.map((post) => (
                   <tr key={post.id} className="hover:bg-gray-50/50">
-                    <td className="p-4 font-medium text-navy">{post.title}</td>
+                    <td className="p-4 font-medium text-charcoal">{post.title}</td>
                     <td className="p-4 text-gray-600">{post.author}</td>
                     <td className="p-4 text-gray-600">
                       {new Date(post.created_at).toLocaleDateString()}
@@ -63,7 +63,7 @@ export default async function AdminBlogPage() {
                       <div className="flex items-center gap-3">
                         <Link
                           href={`/admin/blog/${post.id}`}
-                          className="text-gray-400 hover:text-gold transition-colors"
+                          className="text-gray-400 hover:text-corporate transition-colors"
                           title="Edit"
                         >
                           <Edit size={16} />

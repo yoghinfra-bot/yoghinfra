@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!product) return {};
 
   return {
-    title: product.meta_title || `${product.name} | Angel Metal & Alloys`,
+    title: product.meta_title || `${product.name} | YOGH INFRA`,
     description: product.meta_description || product.short_description,
     alternates: { canonical: `/products/${params.category}/${params.slug}` },
   };
@@ -54,10 +54,10 @@ export default async function ProductDetailPage({ params }: Props) {
     "@context": "https://schema.org",
     "@type": "Product",
     name: product.name,
-    image: product.primary_image_url || "https://angelmetalalloys.com/og-image.jpg",
+    image: product.primary_image_url || "https://yoghinfra.com/og-image.jpg",
     description: product.full_description || product.short_description,
-    brand: { "@type": "Brand", name: "Angel Metal & Alloys" },
-    manufacturer: { "@type": "Organization", name: "Angel Metal & Alloys" },
+    brand: { "@type": "Brand", name: "YOGH INFRA" },
+    manufacturer: { "@type": "Organization", name: "YOGH INFRA" },
   };
 
   const breadcrumbJsonLd = {
@@ -81,18 +81,18 @@ export default async function ProductDetailPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
 
-      <div className="bg-brand-bg min-h-screen pb-20">
+      <div className="bg-gray-50 min-h-screen pb-20">
         {/* Breadcrumb Header */}
         <div className="bg-white border-b border-gray-200 pt-32 pb-4">
           <div className="section-container">
             <nav className="flex items-center gap-2 text-gray-500 text-xs overflow-x-auto whitespace-nowrap">
-              <Link href="/" className="hover:text-gold transition-colors">Home</Link>
+              <Link href="/" className="hover:text-corporate transition-colors">Home</Link>
               <ChevronRight size={12} />
-              <Link href="/products" className="hover:text-gold transition-colors">Products</Link>
+              <Link href="/products" className="hover:text-corporate transition-colors">Products</Link>
               <ChevronRight size={12} />
-              <Link href={`/products/${category.slug}`} className="hover:text-gold transition-colors">{category.label}</Link>
+              <Link href={`/products/${category.slug}`} className="hover:text-corporate transition-colors">{category.label}</Link>
               <ChevronRight size={12} />
-              <span className="text-navy font-semibold">{product.name}</span>
+              <span className="text-charcoal font-semibold">{product.name}</span>
             </nav>
           </div>
         </div>
@@ -119,8 +119,8 @@ export default async function ProductDetailPage({ params }: Props) {
                       />
                     ) : (
                       <div className="text-center">
-                        <div className="text-navy/20 font-display font-black text-6xl mb-2">SS/Carbon Steel</div>
-                        <div className="text-navy/30 text-sm font-semibold tracking-widest uppercase">Premium Quality</div>
+                        <div className="text-charcoal/20 font-display font-black text-6xl mb-2">SS/Carbon Steel</div>
+                        <div className="text-charcoal/30 text-sm font-semibold tracking-widest uppercase">Premium Quality</div>
                       </div>
                     )}
                   </div>
@@ -128,7 +128,7 @@ export default async function ProductDetailPage({ params }: Props) {
                   {/* Info Box */}
                   <div>
                     <div className="standard-badge mb-4">{category.label}</div>
-                    <h1 className="font-display font-bold text-3xl md:text-4xl text-navy mb-4">
+                    <h1 className="font-display font-bold text-3xl md:text-4xl text-charcoal mb-4">
                       {product.name}
                     </h1>
                     {product.short_description && (
@@ -141,13 +141,13 @@ export default async function ProductDetailPage({ params }: Props) {
                       {product.size_range && (
                         <div>
                           <div className="text-xs text-gray-500 font-semibold uppercase tracking-wider mb-1">Size Range</div>
-                          <div className="text-navy font-medium">{product.size_range}</div>
+                          <div className="text-charcoal font-medium">{product.size_range}</div>
                         </div>
                       )}
                       {product.pressure_class && (
                         <div>
                           <div className="text-xs text-gray-500 font-semibold uppercase tracking-wider mb-1">Pressure Class / Schedule</div>
-                          <div className="text-navy font-medium">{product.pressure_class}</div>
+                          <div className="text-charcoal font-medium">{product.pressure_class}</div>
                         </div>
                       )}
                     </div>
@@ -158,7 +158,7 @@ export default async function ProductDetailPage({ params }: Props) {
               {/* Description */}
               {product.full_description && (
                 <div className="bg-white rounded-3xl p-6 md:p-10 shadow-sm border border-gray-100">
-                  <h3 className="text-xl font-display font-bold text-navy mb-4">Description</h3>
+                  <h3 className="text-xl font-display font-bold text-charcoal mb-4">Description</h3>
                   <div className="prose prose-gray max-w-none text-gray-600">
                     <p>{product.full_description}</p>
                   </div>
@@ -168,10 +168,10 @@ export default async function ProductDetailPage({ params }: Props) {
               {/* Specifications & Grades */}
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-3xl p-8 shadow-sm border border-gray-100">
-                  <h3 className="text-xl font-display font-bold text-navy mb-6">Material Grades</h3>
+                  <h3 className="text-xl font-display font-bold text-charcoal mb-6">Material Grades</h3>
                   <div className="flex flex-wrap gap-2">
                     {materialGrades.map((g: string) => (
-                      <span key={g} className="px-3 py-1.5 bg-steel/10 text-navy text-sm font-semibold rounded-lg border border-steel/20">
+                      <span key={g} className="px-3 py-1.5 bg-steel/10 text-charcoal text-sm font-semibold rounded-lg border border-steel/20">
                         {g}
                       </span>
                     ))}
@@ -179,17 +179,17 @@ export default async function ProductDetailPage({ params }: Props) {
                 </div>
 
                 <div className="bg-white rounded-3xl p-8 shadow-sm border border-gray-100">
-                  <h3 className="text-xl font-display font-bold text-navy mb-6">Standards & Specifications</h3>
+                  <h3 className="text-xl font-display font-bold text-charcoal mb-6">Standards & Specifications</h3>
                   <div className="space-y-3">
                     {standards.map((s: string) => (
                       <div key={s} className="flex items-start gap-3">
-                        <CheckCircle2 size={18} className="text-gold flex-shrink-0 mt-0.5" />
+                        <CheckCircle2 size={18} className="text-corporate flex-shrink-0 mt-0.5" />
                         <span className="text-gray-700">{s}</span>
                       </div>
                     ))}
                     {Object.entries(specs).map(([key, val]) => (
                       <div key={key} className="flex items-start gap-3">
-                        <CheckCircle2 size={18} className="text-gold flex-shrink-0 mt-0.5" />
+                        <CheckCircle2 size={18} className="text-corporate flex-shrink-0 mt-0.5" />
                         <span className="text-gray-700"><strong className="font-semibold">{key}:</strong> {val as string}</span>
                       </div>
                     ))}
@@ -206,22 +206,22 @@ export default async function ProductDetailPage({ params }: Props) {
 
                 {/* Additional Info Cards */}
                 <div className="mt-6 bg-white rounded-2xl p-6 border border-gray-200 shadow-sm">
-                  <h4 className="font-display font-bold text-navy mb-4">Why Source From Us?</h4>
+                  <h4 className="font-display font-bold text-charcoal mb-4">Why Source From Us?</h4>
                   <ul className="space-y-3 text-sm text-gray-600">
                     <li className="flex items-start gap-2">
-                      <div className="w-1.5 h-1.5 rounded-full bg-gold mt-1.5" />
+                      <div className="w-1.5 h-1.5 rounded-full bg-corporate mt-1.5" />
                       Mill Test Certificate (MTC) EN 10204 3.1 provided
                     </li>
                     <li className="flex items-start gap-2">
-                      <div className="w-1.5 h-1.5 rounded-full bg-gold mt-1.5" />
+                      <div className="w-1.5 h-1.5 rounded-full bg-corporate mt-1.5" />
                       100% Traceability & PMI Testing
                     </li>
                     <li className="flex items-start gap-2">
-                      <div className="w-1.5 h-1.5 rounded-full bg-gold mt-1.5" />
+                      <div className="w-1.5 h-1.5 rounded-full bg-corporate mt-1.5" />
                       Third-Party Inspection (TPI) accepted
                     </li>
                     <li className="flex items-start gap-2">
-                      <div className="w-1.5 h-1.5 rounded-full bg-gold mt-1.5" />
+                      <div className="w-1.5 h-1.5 rounded-full bg-corporate mt-1.5" />
                       Global shipping (FOB, CIF, DDP)
                     </li>
                   </ul>

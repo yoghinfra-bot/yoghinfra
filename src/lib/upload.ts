@@ -5,7 +5,7 @@ export async function uploadProductImage(fileBuffer: string | Buffer, productSlu
     cloudinary.uploader.upload(
       `data:image/png;base64,${fileBuffer.toString('base64')}`, // Adjust for actual buffer handling
       {
-        folder: `angel-metal/products/${productSlug}`,
+        folder: `yogh-infra/products/${productSlug}`,
         use_filename: true,
       },
       (error, result) => {

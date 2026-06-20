@@ -46,8 +46,8 @@ export default function InquiryActions({ id, status, email, name }: Props) {
         </button>
       )}
       <a
-        href={`mailto:${email}?subject=Re: Your Inquiry to Angel Metal %26 Alloys&body=Dear ${name},%0A%0A`}
-        className="p-1.5 rounded-lg hover:bg-gold/10 text-gold transition-colors"
+        href={`mailto:${email}?subject=Re: Your Inquiry to Yogh Infra %26 Alloys&body=Dear ${name},%0A%0A`}
+        className="p-1.5 rounded-lg hover:bg-corporate/10 text-corporate transition-colors"
         title="Reply by Email"
       >
         <Mail size={14} />

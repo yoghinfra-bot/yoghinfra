@@ -78,16 +78,16 @@ export default function ContactPage() {
 
         <div className="section-container relative z-10">
           <h1 className="section-heading-white mb-4">
-            Contact <span className="text-gradient-gold">Angel Metal & Alloys</span>
+            Contact <span className="text-gradient-gold">YOGH INFRA</span>
           </h1>
-          <p className="text-silver/90 text-lg max-w-2xl">
+          <p className="text-chrome-dark/90 text-lg max-w-2xl">
             Get in touch for product inquiries, pricing, technical specifications, and export queries. 
             Our team responds within 4 business hours.
           </p>
         </div>
       </section>
 
-      <div className="py-16 bg-brand-bg">
+      <div className="py-16 bg-gray-50">
         <div className="section-container">
           <div className="grid lg:grid-cols-3 gap-12">
             {/* Left: Contact Info */}
@@ -95,10 +95,10 @@ export default function ContactPage() {
               {/* Office */}
               <div className="bg-white rounded-2xl border border-gray-100 p-6">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-10 h-10 rounded-xl bg-navy flex items-center justify-center">
-                    <MapPin size={18} className="text-gold" />
+                  <div className="w-10 h-10 rounded-xl bg-pearl flex items-center justify-center">
+                    <MapPin size={18} className="text-corporate" />
                   </div>
-                  <h3 className="font-display font-bold text-navy">Office Address</h3>
+                  <h3 className="font-display font-bold text-charcoal">Office Address</h3>
                 </div>
                 <p className="text-gray-600 text-sm leading-relaxed">
                   B-820 Sun West Bank,<br />
@@ -111,10 +111,10 @@ export default function ContactPage() {
               {/* Factory */}
               <div className="bg-white rounded-2xl border border-gray-100 p-6">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-10 h-10 rounded-xl bg-navy flex items-center justify-center">
-                    <MapPin size={18} className="text-gold" />
+                  <div className="w-10 h-10 rounded-xl bg-pearl flex items-center justify-center">
+                    <MapPin size={18} className="text-corporate" />
                   </div>
-                  <h3 className="font-display font-bold text-navy">Factory / Works</h3>
+                  <h3 className="font-display font-bold text-charcoal">Factory / Works</h3>
                 </div>
                 <p className="text-gray-600 text-sm leading-relaxed">
                   B-11/B-12 Sumel 6 Industrial Park,<br />
@@ -126,16 +126,16 @@ export default function ContactPage() {
               {/* Phone */}
               <div className="bg-white rounded-2xl border border-gray-100 p-6">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-10 h-10 rounded-xl bg-navy flex items-center justify-center">
-                    <Phone size={18} className="text-gold" />
+                  <div className="w-10 h-10 rounded-xl bg-pearl flex items-center justify-center">
+                    <Phone size={18} className="text-corporate" />
                   </div>
-                  <h3 className="font-display font-bold text-navy">Phone / WhatsApp</h3>
+                  <h3 className="font-display font-bold text-charcoal">Phone / WhatsApp</h3>
                 </div>
                 <div className="space-y-2">
-                  {["+91 9974334455", "+91 9712012040"].map((phone) => (
+                  {["+91 9662679224", "+91 9712012040"].map((phone) => (
                     <a key={phone} href={`tel:${phone.replace(/\s/g, "")}`}
-                      className="flex items-center gap-2 text-gray-600 text-sm hover:text-gold transition-colors">
-                      <Phone size={13} className="text-gold/50" /> {phone}
+                      className="flex items-center gap-2 text-gray-600 text-sm hover:text-corporate transition-colors">
+                      <Phone size={13} className="text-corporate/50" /> {phone}
                     </a>
                   ))}
                 </div>
@@ -144,14 +144,14 @@ export default function ContactPage() {
               {/* Email */}
               <div className="bg-white rounded-2xl border border-gray-100 p-6">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-10 h-10 rounded-xl bg-navy flex items-center justify-center">
-                    <Mail size={18} className="text-gold" />
+                  <div className="w-10 h-10 rounded-xl bg-pearl flex items-center justify-center">
+                    <Mail size={18} className="text-corporate" />
                   </div>
-                  <h3 className="font-display font-bold text-navy">Email</h3>
+                  <h3 className="font-display font-bold text-charcoal">Email</h3>
                 </div>
-                <a href="mailto:info@angelalloys.com"
-                  className="text-gold text-sm hover:underline break-all">
-                  info@angelalloys.com
+                <a href="mailto:info@yoghinfra.com"
+                  className="text-corporate text-sm hover:underline break-all">
+                  info@yoghinfra.com
                 </a>
                 <div className="flex items-center gap-2 text-gray-500 text-xs mt-2">
                   <Clock size={12} /> Responds within 4 business hours
@@ -159,15 +159,15 @@ export default function ContactPage() {
               </div>
 
               {/* GST */}
-              <div className="bg-brand-bg border border-gray-200 rounded-xl px-5 py-3 text-sm text-gray-500">
-                <span className="font-semibold text-navy">Proprietor:</span> Mahendra Mehta
+              <div className="bg-gray-50 border border-gray-200 rounded-xl px-5 py-3 text-sm text-gray-500">
+                <span className="font-semibold text-charcoal">Proprietor:</span> Mahendra Mehta
               </div>
             </div>
 
             {/* Right: Inquiry Form */}
             <div className="lg:col-span-2">
               <div className="bg-white rounded-2xl border border-gray-100 p-8 shadow-sm">
-                <h2 className="font-display font-bold text-navy text-2xl mb-2">Send an Inquiry</h2>
+                <h2 className="font-display font-bold text-charcoal text-2xl mb-2">Send an Inquiry</h2>
                 <p className="text-gray-500 text-sm mb-8">
                   Fill in the form below with your requirements. The more detail you provide, 
                   the faster we can prepare your quote.
@@ -178,10 +178,10 @@ export default function ContactPage() {
                     <div className="w-20 h-20 rounded-full bg-green-50 flex items-center justify-center mx-auto mb-4">
                       <CheckCircle2 size={40} className="text-green-500" />
                     </div>
-                    <h3 className="font-display font-bold text-navy text-xl mb-2">Inquiry Received!</h3>
+                    <h3 className="font-display font-bold text-charcoal text-xl mb-2">Inquiry Received!</h3>
                     <p className="text-gray-500">Our team will contact you within 4 business hours.</p>
                     <button onClick={() => setStatus("idle")}
-                      className="mt-6 text-gold font-medium text-sm hover:underline">
+                      className="mt-6 text-corporate font-medium text-sm hover:underline">
                       Send another inquiry
                     </button>
                   </div>
@@ -262,7 +262,7 @@ export default function ContactPage() {
                       </div>
                     )}
 
-                    <button type="submit" disabled={status === "loading"} className="btn-gold w-full justify-center py-4 text-base disabled:opacity-70">
+                    <button type="submit" disabled={status === "loading"} className="btn-rust w-full justify-center py-4 text-base disabled:opacity-70">
                       {status === "loading" ? (
                         <><Loader2 size={18} className="animate-spin" /> Sending Inquiry...</>
                       ) : (
@@ -283,7 +283,7 @@ export default function ContactPage() {
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Angel Metal & Alloys Office Location"
+                  title="YOGH INFRA Office Location"
                 />
               </div>
             </div>

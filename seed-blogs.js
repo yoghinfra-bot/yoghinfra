@@ -19,13 +19,13 @@ const posts = [
     excerpt: 'Choosing the wrong stainless steel/carbon steel grade costs money, causes failures, and risks shutdowns. This definitive guide explains when to use SS/Carbon Steel 304, SS/Carbon Steel 316, SS/Carbon Steel 316L, and Duplex steel in pipe fittings — with real application examples from pharma, oil & gas, and chemical industries.',
     content: `# SS/Carbon Steel 304 vs SS/Carbon Steel 316L Pipe Fittings: Complete Grade Selection Guide for Engineers
 
-**Published by Angel Metal & Alloys, Ahmedabad | Technical Resource**
+**Published by YOGH INFRA, Ahmedabad | Technical Resource**
 
 ---
 
 The single most common mistake engineers make when specifying stainless steel/carbon steel pipe fittings is treating grade selection as an afterthought. They pick SS/Carbon Steel 304 because it is cheaper, or SS/Carbon Steel 316L because it "sounds better" — without understanding why one grade outperforms the other in specific environments. This guide eliminates that guesswork.
 
-At Angel Metal & Alloys, we manufacture and export SS/Carbon Steel pipe fittings, flanges, and forged components from Ahmedabad to 30+ countries. Every week, our technical team answers the same question from procurement engineers across India, UAE, Singapore, and the UK: *"Which grade should I specify for this application?"*
+At YOGH INFRA, we manufacture and export SS/Carbon Steel pipe fittings, flanges, and forged components from Ahmedabad to 30+ countries. Every week, our technical team answers the same question from procurement engineers across India, UAE, Singapore, and the UK: *"Which grade should I specify for this application?"*
 
 This article gives you the engineering answer — clearly, without jargon.
 
@@ -97,7 +97,7 @@ Pharmaceutical manufacturing requires high-purity piping. Clean-In-Place (CIP) a
 
 SS/Carbon Steel 316L is mandated by cGMP guidelines for product contact surfaces. The low carbon content ensures no contamination from sensitised weld zones, which is critical for injectable and API manufacturing lines.
 
-*Angel Metal & Alloys supplies SS/Carbon Steel 316L butt weld fittings, flanges, and forged fittings to several pharmaceutical SEZs in Gujarat, including Dahej and Jambusar.*
+*YOGH INFRA supplies SS/Carbon Steel 316L butt weld fittings, flanges, and forged fittings to several pharmaceutical SEZs in Gujarat, including Dahej and Jambusar.*
 
 ### Chemical Industry (Gujarat — Ankleshwar, Nandesari, Vapi)
 
@@ -162,7 +162,7 @@ When procuring SS/Carbon Steel pipe fittings or flanges, always demand a Mill Te
 - Heat number is traceable to the original mill
 - PMI (Positive Material Identification) test report matches MTC data
 
-At Angel Metal & Alloys, every consignment is dispatched with full MTC traceability, spectroscopy test reports, and dimensional inspection certificates.
+At YOGH INFRA, every consignment is dispatched with full MTC traceability, spectroscopy test reports, and dimensional inspection certificates.
 
 ---
 
@@ -184,17 +184,17 @@ At Angel Metal & Alloys, every consignment is dispatched with full MTC traceabil
 
 ## Get the Right Grade for Your Project
 
-Angel Metal & Alloys manufactures and stocks all the grades listed in this guide — from SS/Carbon Steel 304 to Super Duplex 2507 — in butt weld fittings, flanges, forged fittings, pipes, and fasteners. Our technical team in Ahmedabad provides free grade recommendation for your specific application.
+YOGH INFRA manufactures and stocks all the grades listed in this guide — from SS/Carbon Steel 304 to Super Duplex 2507 — in butt weld fittings, flanges, forged fittings, pipes, and fasteners. Our technical team in Ahmedabad provides free grade recommendation for your specific application.
 
-**Call us:** +91 9974334455
-**Email:** info@angelalloys.com
-**WhatsApp:** +91 9974334455
+**Call us:** +91 9662679224
+**Email:** info@yoghinfra.com
+**WhatsApp:** +91 9662679224
 
-*Angel Metal & Alloys, B-820 Sun West Bank, Ahmedabad – 380013, Gujarat, India*`,
-    author: 'Angel Metal & Alloys — Technical Team',
+*YOGH INFRA, B-820 Sun West Bank, Ahmedabad – 380013, Gujarat, India*`,
+    author: 'YOGH INFRA — Technical Team',
     published: true,
-    meta_title: 'SS/Carbon Steel 304 vs SS/Carbon Steel 316L Pipe Fittings Grade Selection Guide | Angel Metal Ahmedabad',
-    meta_description: 'Complete engineer\'s guide to choosing SS/Carbon Steel 304, SS/Carbon Steel 316, SS/Carbon Steel 316L, or Duplex for pipe fittings and flanges. Industry-specific recommendations for pharma, chemical, oil & gas. By Angel Metal & Alloys, Ahmedabad.'
+    meta_title: 'SS/Carbon Steel 304 vs SS/Carbon Steel 316L Pipe Fittings Grade Selection Guide | Yogh Infra Ahmedabad',
+    meta_description: 'Complete engineer\'s guide to choosing SS/Carbon Steel 304, SS/Carbon Steel 316, SS/Carbon Steel 316L, or Duplex for pipe fittings and flanges. Industry-specific recommendations for pharma, chemical, oil & gas. By YOGH INFRA, Ahmedabad.'
   },
   {
     slug: 'asme-b16-5-flange-pressure-class-selection-guide',
@@ -202,7 +202,7 @@ Angel Metal & Alloys manufactures and stocks all the grades listed in this guide
     excerpt: 'Specifying the wrong pressure class flange is one of the most dangerous — and expensive — mistakes in piping engineering. This practical guide explains ASME B16.5 pressure classes, how temperature affects ratings, and a step-by-step selection method used by plant engineers in India and globally.',
     content: `# ASME B16.5 Flange Pressure Class Guide: How to Choose Class 150, 300, 600, 900, 1500 or 2500
 
-**Published by Angel Metal & Alloys, Ahmedabad | Technical Resource**
+**Published by YOGH INFRA, Ahmedabad | Technical Resource**
 
 ---
 
@@ -324,7 +324,7 @@ Many Indian projects involve European clients or EPC contractors who specify DIN
 
 These are approximate equivalences only. Bolt hole patterns, face-to-face dimensions, and facing dimensions differ between ASME and DIN flanges. Never bolt an ASME B16.5 flange directly to a DIN EN 1092-1 flange without verifying dimensional compatibility and pressure-temperature ratings independently for each standard.
 
-Angel Metal & Alloys manufactures flanges to both ASME B16.5 and DIN standards — clearly marked and certified separately. Specify which standard you need in your purchase order.
+YOGH INFRA manufactures flanges to both ASME B16.5 and DIN standards — clearly marked and certified separately. Specify which standard you need in your purchase order.
 
 ---
 
@@ -391,9 +391,9 @@ Raised Face (RF) is standard for Class 150 and above in most services. Ring Type
 
 ---
 
-## Angel Metal & Alloys: Certified to ASME B16.5
+## YOGH INFRA: Certified to ASME B16.5
 
-Angel Metal & Alloys manufactures and stocks SS/Carbon Steel flanges in all seven ASME B16.5 pressure classes, in sizes ½" NB to 24" NB, in all material grades from SS/Carbon Steel 304 to Super Duplex 2507. Every flange is dispatched with:
+YOGH INFRA manufactures and stocks SS/Carbon Steel flanges in all seven ASME B16.5 pressure classes, in sizes ½" NB to 24" NB, in all material grades from SS/Carbon Steel 304 to Super Duplex 2507. Every flange is dispatched with:
 
 - Mill Test Certificate (MTC) with full chemical and mechanical traceability
 - Dimensional inspection report per ASME B16.5
@@ -403,15 +403,15 @@ Angel Metal & Alloys manufactures and stocks SS/Carbon Steel flanges in all seve
 
 Our experienced team can review your line list or P&ID and recommend the correct class and grade for every line — at no charge.
 
-**Call us:** +91 9974334455
-**Email:** info@angelalloys.com
-**Request Quote:** angelmetalalloys.com/request-quote
+**Call us:** +91 9662679224
+**Email:** info@yoghinfra.com
+**Request Quote:** yoghinfra.com/request-quote
 
-*Angel Metal & Alloys, B-820 Sun West Bank, Opp Rajasthan Hospital, Ahmedabad – 380013, Gujarat, India. Est. 2007. Exporting to 30+ countries.*`,
-    author: 'Angel Metal & Alloys — Technical Team',
+*YOGH INFRA, B-820 Sun West Bank, Opp Rajasthan Hospital, Ahmedabad – 380013, Gujarat, India. Est. 2007. Exporting to 30+ countries.*`,
+    author: 'YOGH INFRA — Technical Team',
     published: true,
-    meta_title: 'ASME B16.5 Flange Pressure Class Selection Guide: 150 to 2500 | Angel Metal Ahmedabad',
-    meta_description: 'Practical ASME B16.5 flange pressure class selection guide — Class 150, 300, 600, 900, 1500, 2500. Includes temperature de-rating tables, step-by-step selection method, and industry applications. By Angel Metal & Alloys, Ahmedabad.'
+    meta_title: 'ASME B16.5 Flange Pressure Class Selection Guide: 150 to 2500 | Yogh Infra Ahmedabad',
+    meta_description: 'Practical ASME B16.5 flange pressure class selection guide — Class 150, 300, 600, 900, 1500, 2500. Includes temperature de-rating tables, step-by-step selection method, and industry applications. By YOGH INFRA, Ahmedabad.'
   }
 ];
 

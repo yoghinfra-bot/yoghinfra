@@ -197,7 +197,7 @@ CREATE TABLE posts (
   content TEXT,
   cover_image TEXT,
   cover_image_public_id TEXT,
-  author TEXT DEFAULT 'Angel Metal & Alloys',
+  author TEXT DEFAULT 'YOGH INFRA',
   published BOOLEAN DEFAULT FALSE,
   meta_title TEXT,
   meta_description TEXT

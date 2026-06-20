@@ -73,14 +73,14 @@ export default function RequestQuotePage() {
           <h1 className="section-heading-white mb-4">
             Request a <span className="text-gradient-gold">Quote</span>
           </h1>
-          <p className="text-silver/70 text-lg max-w-2xl">
+          <p className="text-chrome-dark/70 text-lg max-w-2xl">
             Fill in your requirements below. Our team will respond with competitive pricing 
             within 4–8 business hours.
           </p>
         </div>
       </section>
 
-      <div className="py-16 bg-brand-bg">
+      <div className="py-16 bg-gray-50">
         <div className="section-container">
           <div className="grid lg:grid-cols-3 gap-12">
             {/* Left: Form */}
@@ -90,21 +90,21 @@ export default function RequestQuotePage() {
                   <div className="w-20 h-20 rounded-full bg-green-50 flex items-center justify-center mx-auto mb-6">
                     <CheckCircle2 size={40} className="text-green-500" />
                   </div>
-                  <h2 className="font-display font-bold text-navy text-2xl mb-3">Quote Request Sent!</h2>
+                  <h2 className="font-display font-bold text-charcoal text-2xl mb-3">Quote Request Sent!</h2>
                   <p className="text-gray-500 mb-2">
                     Thank you! We&apos;ve received your quote request and will respond within 4–8 business hours.
                   </p>
                   <p className="text-gray-400 text-sm mb-8">
-                    For urgent requirements, call us directly at <strong className="text-navy">+91 9974334455</strong>
+                    For urgent requirements, call us directly at <strong className="text-charcoal">+91 9662679224</strong>
                   </p>
                   <button onClick={() => setStatus("idle")}
-                    className="btn-gold inline-flex">
+                    className="btn-rust inline-flex">
                     Submit Another Request
                   </button>
                 </div>
               ) : (
                 <div className="bg-white border border-gray-100 rounded-3xl p-8 shadow-sm">
-                  <h2 className="font-display font-bold text-navy text-xl mb-6">Quote Details</h2>
+                  <h2 className="font-display font-bold text-charcoal text-xl mb-6">Quote Details</h2>
                   <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
                     {/* Contact Section */}
                     <div>
@@ -199,7 +199,7 @@ export default function RequestQuotePage() {
                     )}
 
                     <button type="submit" disabled={status === "loading"}
-                      className="btn-gold w-full justify-center py-4 text-base disabled:opacity-60">
+                      className="btn-rust w-full justify-center py-4 text-base disabled:opacity-60">
                       {status === "loading" ? (
                         <><Loader2 size={18} className="animate-spin" /> Submitting Request...</>
                       ) : (
@@ -217,21 +217,21 @@ export default function RequestQuotePage() {
 
             {/* Right: Info */}
             <div className="space-y-5">
-              <div className="bg-navy rounded-2xl p-6 text-center">
-                <div className="text-gold font-display font-bold text-2xl mb-1">4–8 Hours</div>
-                <div className="text-silver/70 text-sm">Average response time</div>
+              <div className="bg-pearl rounded-2xl p-6 text-center">
+                <div className="text-corporate font-display font-bold text-2xl mb-1">4–8 Hours</div>
+                <div className="text-chrome-dark/70 text-sm">Average response time</div>
               </div>
               <div className="bg-white border border-gray-100 rounded-2xl p-6 space-y-4">
-                <h3 className="font-display font-bold text-navy text-base">Direct Contact</h3>
-                <a href="tel:+919712012040" className="flex items-center gap-3 text-gray-600 text-sm hover:text-gold transition-colors">
-                  <Phone size={15} className="text-gold" /> +91 9712012040
+                <h3 className="font-display font-bold text-charcoal text-base">Direct Contact</h3>
+                <a href="tel:+919712012040" className="flex items-center gap-3 text-gray-600 text-sm hover:text-corporate transition-colors">
+                  <Phone size={15} className="text-corporate" /> +91 9712012040
                 </a>
-                <a href="mailto:info@angelalloys.com" className="flex items-center gap-3 text-gold text-sm hover:underline break-all">
-                  <Mail size={15} className="text-gold flex-shrink-0" /> info@angelalloys.com
+                <a href="mailto:info@yoghinfra.com" className="flex items-center gap-3 text-corporate text-sm hover:underline break-all">
+                  <Mail size={15} className="text-corporate flex-shrink-0" /> info@yoghinfra.com
                 </a>
               </div>
-              <div className="bg-brand-bg border border-gray-200 rounded-2xl p-6 space-y-3">
-                <h3 className="font-display font-bold text-navy text-sm">What to Expect</h3>
+              <div className="bg-gray-50 border border-gray-200 rounded-2xl p-6 space-y-3">
+                <h3 className="font-display font-bold text-charcoal text-sm">What to Expect</h3>
                 {[
                   "Competitive FOB/CIF pricing",
                   "Lead time & availability",
@@ -240,7 +240,7 @@ export default function RequestQuotePage() {
                   "TPI arrangement if needed",
                 ].map((item) => (
                   <div key={item} className="flex items-center gap-2 text-sm text-gray-600">
-                    <CheckCircle2 size={13} className="text-gold flex-shrink-0" />
+                    <CheckCircle2 size={13} className="text-corporate flex-shrink-0" />
                     {item}
                   </div>
                 ))}

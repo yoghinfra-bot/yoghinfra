@@ -9,12 +9,12 @@ export const AutoReplyEmail = ({ fullName }: AutoReplyEmailProps) => {
   return (
     <Html>
       <Head />
-      <Preview>Thank you for contacting Angel Metal & Alloys</Preview>
+      <Preview>Thank you for contacting YOGH INFRA</Preview>
       <Body style={main}>
         <Container style={container}>
           {/* Header */}
           <Section style={header}>
-            <Heading style={headerTitle}>Angel Metal & Alloys</Heading>
+            <Heading style={headerTitle}>YOGH INFRA</Heading>
             <Text style={headerSubtitle}>Premium SS/Carbon Steel Pipe Fittings & Flanges</Text>
           </Section>
 
@@ -22,7 +22,7 @@ export const AutoReplyEmail = ({ fullName }: AutoReplyEmailProps) => {
           <Section style={content}>
             <Text style={paragraph}>Dear {fullName},</Text>
             <Text style={paragraph}>
-              Thank you for reaching out to <strong>Angel Metal & Alloys</strong>. We have successfully received your inquiry.
+              Thank you for reaching out to <strong>YOGH INFRA</strong>. We have successfully received your inquiry.
             </Text>
             <Text style={paragraph}>
               Our sales engineering team is reviewing your requirements and will get back to you with a comprehensive quotation and technical details within 4 business hours.
@@ -44,7 +44,7 @@ export const AutoReplyEmail = ({ fullName }: AutoReplyEmailProps) => {
             <Text style={signoff}>
               Best Regards,<br />
               <strong>Sales Team</strong><br />
-              Angel Metal & Alloys<br />
+              YOGH INFRA<br />
               Ahmedabad, Gujarat, India
             </Text>
           </Section>

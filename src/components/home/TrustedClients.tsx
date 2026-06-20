@@ -30,7 +30,7 @@ export default function TrustedClients() {
           {repeatedClients.map((client, idx) => (
             <div
               key={idx}
-              className="mx-8 px-8 py-4 bg-gray-50 border border-gray-100 rounded-xl font-display font-bold text-gray-400 text-lg sm:text-xl hover:text-navy hover:bg-white hover:shadow-lg transition-all cursor-default"
+              className="mx-8 px-8 py-4 bg-gray-50 border border-gray-100 rounded-xl font-display font-bold text-gray-400 text-lg sm:text-xl hover:text-charcoal hover:bg-white hover:shadow-lg transition-all cursor-default"
             >
               {client}
             </div>

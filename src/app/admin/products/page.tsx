@@ -98,7 +98,7 @@ export default function ProductsPage() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-display font-bold text-navy">Product Catalog</h1>
+          <h1 className="text-2xl font-display font-bold text-charcoal">Product Catalog</h1>
           <p className="text-gray-500 text-sm mt-1">
             {loading ? "Loading..." : `${products.length} total products · ${publishedCount} published · ${draftCount} drafts`}
           </p>
@@ -180,7 +180,7 @@ export default function ProductsPage() {
                       <LayoutDashboard size={32} className="text-gray-200" />
                       <span>No products found.</span>
                       {search && (
-                        <button onClick={() => { setSearch(""); setCategoryFilter("all"); }} className="text-gold text-xs underline">
+                        <button onClick={() => { setSearch(""); setCategoryFilter("all"); }} className="text-corporate text-xs underline">
                           Clear filters
                         </button>
                       )}
@@ -200,18 +200,18 @@ export default function ProductsPage() {
                           )}
                           <div className="absolute inset-0 bg-black/50 hidden group-hover:flex items-center justify-center cursor-pointer">
                             <CldUploadWidget
-                              uploadPreset="angel-metal-products"
-                              options={{ folder: 'angel-metal/products', maxFiles: 1, resourceType: 'image' }}
+                              uploadPreset="yogh-infra-products"
+                              options={{ folder: 'yogh-infra/products', maxFiles: 1, resourceType: 'image' }}
                               onSuccess={(result: any) => updatePrimaryImage(product.id, result.info.secure_url)}
                             >
                               {({ open }) => (
-                                <button onClick={() => open()} title="Upload Image"><Upload size={14} className="text-white" /></button>
+                                <button onClick={() => open()} title="Upload Image"><Upload size={14} className="text-charcoal" /></button>
                               )}
                             </CldUploadWidget>
                           </div>
                         </div>
                         <div className="min-w-0">
-                          <div className="font-semibold text-navy truncate max-w-[220px]">{product.name}</div>
+                          <div className="font-semibold text-charcoal truncate max-w-[220px]">{product.name}</div>
                           <div className="text-xs text-gray-400 truncate max-w-[220px]">/{product.slug}</div>
                         </div>
                       </div>
@@ -279,7 +279,7 @@ export default function ProductsPage() {
                   onClick={() => setPage(i + 1)}
                   className={`w-7 h-7 text-xs rounded border transition-colors ${
                     page === i + 1
-                      ? "bg-navy text-white border-navy"
+                      ? "bg-pearl text-charcoal border-slate-900"
                       : "border-gray-200 text-gray-600 hover:bg-white"
                   }`}
                 >

@@ -10,39 +10,35 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Brand palette — Angel Metal & Alloys
-        navy: {
-          DEFAULT: "#0a1628",
-          50: "#e8edf5",
-          100: "#c5d0e6",
-          200: "#9fb1d5",
-          300: "#7892c4",
-          400: "#5478b6",
-          500: "#1a3a6b",
-          600: "#152f58",
-          700: "#0f2345",
-          800: "#0a1628",
-          900: "#050b14",
+        // Brand palette — YOGH INFRA (Bright Business Theme)
+        pearl: {
+          DEFAULT: "#FFFFFF",
+          light: "#F8FAFC",
+          card: "#F1F5F9",
         },
-        steel: {
-          DEFAULT: "#1a3a6b",
-          light: "#2a5090",
-          dark: "#0f2345",
+        corporate: {
+          DEFAULT: "#0056D2",
+          light: "#1A73E8",
+          dark: "#003A99",
         },
-        gold: {
-          DEFAULT: "#d4922a",
-          light: "#f0b44c",
-          lighter: "#f7d08a",
-          dark: "#b87820",
+        industrial: {
+          DEFAULT: "#FF6B00",
+          light: "#FF8533",
+          dark: "#CC5500",
         },
-        silver: {
-          DEFAULT: "#c0c8d8",
-          light: "#e8ecf4",
-          dark: "#8a94a8",
+        charcoal: {
+          DEFAULT: "#0F172A",
+          light: "#1E293B",
+          dark: "#020617",
+        },
+        concrete: {
+          DEFAULT: "#E2E8F0",
+          dark: "#94A3B8",
+          darker: "#475569",
         },
         brand: {
-          bg: "#f4f6fa",
-          text: "#0a1628",
+          bg: "#F8FAFC",
+          text: "#0F172A",
         },
         // shadcn/ui semantic tokens
         background: "hsl(var(--background))",
@@ -99,9 +95,9 @@ const config: Config = {
         "display-sm": ["1.875rem", { lineHeight: "1.25" }],
       },
       backgroundImage: {
-        "gradient-navy": "linear-gradient(135deg, #0a1628 0%, #1a3a6b 50%, #0f2345 100%)",
-        "gradient-gold": "linear-gradient(135deg, #d4922a 0%, #f0b44c 100%)",
-        "gradient-hero": "linear-gradient(135deg, #050b14 0%, #0a1628 40%, #1a3a6b 100%)",
+        "gradient-navy": "linear-gradient(135deg, #0a1628 0%, #0F2A4A 50%, #0f2345 100%)",
+        "gradient-gold": "linear-gradient(135deg, #C9CDD3 0%, #8A8F98 100%)",
+        "gradient-hero": "linear-gradient(135deg, #FFFFFF 0%, #F5F6F8 40%, #e8edf5 100%)",
         "gradient-card": "linear-gradient(180deg, rgba(10,22,40,0.9) 0%, rgba(26,58,107,0.7) 100%)",
         "mesh-pattern": "radial-gradient(circle at 20% 80%, rgba(212,146,42,0.08) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(26,58,107,0.15) 0%, transparent 50%)",
       },

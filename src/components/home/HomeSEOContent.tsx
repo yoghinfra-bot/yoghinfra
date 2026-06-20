@@ -58,7 +58,7 @@ export default function HomeSEOContent() {
           {/* SEO Article */}
           <div>
             <div className="section-tag">
-              <span className="w-8 h-0.5 bg-gold" />
+              <span className="w-8 h-0.5 bg-corporate" />
               Company Profile
             </div>
             <h2 className="section-heading mb-6">
@@ -66,7 +66,7 @@ export default function HomeSEOContent() {
             </h2>
             <div className="prose prose-gray text-gray-600 text-sm leading-relaxed">
               <p>
-                Established in 2007, <strong>Angel Metal & Alloys</strong> has emerged as a globally recognized manufacturer, supplier, and exporter of premium quality <strong>Stainless Steel/Carbon Steel Pipe Fittings</strong>, <strong>Flanges</strong>, and Forged Components based in Ahmedabad, Gujarat, India.
+                Established in 2007, <strong>YOGH INFRA</strong> has emerged as a globally recognized manufacturer, supplier, and exporter of premium quality <strong>Stainless Steel/Carbon Steel Pipe Fittings</strong>, <strong>Flanges</strong>, and Forged Components based in Ahmedabad, Gujarat, India.
               </p>
               <p>
                 We specialize in producing high-integrity <strong>butt weld fittings</strong> (elbows, tees, reducers), socket weld fittings, and threaded components conforming to stringent international standards like ASME B16.9, ASTM A403, and ASME B16.11. Our <strong>SS/Carbon Steel flanges</strong> (Weld Neck, Slip-On, Blind) are precision-engineered to ASME B16.5 and EN 1092-1 specifications.
@@ -75,28 +75,28 @@ export default function HomeSEOContent() {
                 Our state-of-the-art manufacturing facility in Ahmedabad ensures that every product undergoes rigorous quality testing, including 100% Positive Material Identification (PMI) and hydrostatic testing. We cater to diverse industries including Oil & Gas, Petrochemicals, Pharmaceuticals, and Power Generation, offering materials ranging from SS/Carbon Steel 304/316L to exotic alloys like Duplex 2205 and Inconel.
               </p>
               <p>
-                With a robust export network spanning over 30 countries, we guarantee competitive pricing, timely worldwide delivery, and absolute compliance with ISO 9001:2015 quality standards. Whether you need standard ASME fittings or custom OEM components, Angel Metal & Alloys is your trusted partner.
+                With a robust export network spanning over 30 countries, we guarantee competitive pricing, timely worldwide delivery, and absolute compliance with ISO 9001:2015 quality standards. Whether you need standard ASME fittings or custom OEM components, YOGH INFRA is your trusted partner.
               </p>
             </div>
           </div>
 
           {/* FAQ Accordion */}
           <div>
-            <h3 className="font-display font-bold text-navy text-2xl mb-8">Frequently Asked Questions</h3>
+            <h3 className="font-display font-bold text-charcoal text-2xl mb-8">Frequently Asked Questions</h3>
             <div className="space-y-3">
               {faqs.map((faq, idx) => (
                 <div 
                   key={idx} 
-                  className={`border rounded-xl transition-colors ${openIndex === idx ? 'border-gold bg-gold/5' : 'border-gray-200 bg-white hover:border-gray-300'}`}
+                  className={`border rounded-xl transition-colors ${openIndex === idx ? 'border-corporate bg-corporate/5' : 'border-gray-200 bg-white hover:border-gray-300'}`}
                 >
                   <button
                     className="w-full flex items-center justify-between p-5 text-left"
                     onClick={() => setOpenIndex(openIndex === idx ? null : idx)}
                   >
-                    <span className="font-semibold text-navy text-sm pr-4">{faq.question}</span>
+                    <span className="font-semibold text-charcoal text-sm pr-4">{faq.question}</span>
                     <ChevronDown 
                       size={18} 
-                      className={`text-gold transition-transform duration-300 ${openIndex === idx ? 'rotate-180' : ''}`} 
+                      className={`text-corporate transition-transform duration-300 ${openIndex === idx ? 'rotate-180' : ''}`} 
                     />
                   </button>
                   <div 

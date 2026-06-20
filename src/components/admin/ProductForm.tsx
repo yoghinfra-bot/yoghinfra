@@ -154,14 +154,14 @@ export default function ProductForm({ initialData, isEdit }: ProductFormProps) {
     <form onSubmit={handleSubmit} className="space-y-8 pb-12">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-display font-bold text-navy">
+          <h1 className="text-2xl font-display font-bold text-charcoal">
             {isEdit ? "Edit Product" : "Create Product"}
           </h1>
         </div>
         <button 
           type="submit" 
           disabled={loading}
-          className="btn-gold flex items-center gap-2 py-2"
+          className="btn-rust flex items-center gap-2 py-2"
         >
           {loading ? <Loader2 size={18} className="animate-spin" /> : <Save size={18} />}
           Save Product
@@ -173,7 +173,7 @@ export default function ProductForm({ initialData, isEdit }: ProductFormProps) {
         {/* Main Details */}
         <div className="lg:col-span-2 space-y-6">
           <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 space-y-4">
-            <h3 className="font-display font-bold text-navy border-b border-gray-100 pb-2">Basic Information</h3>
+            <h3 className="font-display font-bold text-charcoal border-b border-gray-100 pb-2">Basic Information</h3>
             
             <div className="grid md:grid-cols-2 gap-4">
               <div>
@@ -239,8 +239,8 @@ export default function ProductForm({ initialData, isEdit }: ProductFormProps) {
 
           <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 space-y-4">
             <div className="flex items-center justify-between border-b border-gray-100 pb-2">
-              <h3 className="font-display font-bold text-navy">Material Grades</h3>
-              <button type="button" onClick={addGrade} className="text-gold flex items-center gap-1 text-xs font-bold hover:underline">
+              <h3 className="font-display font-bold text-charcoal">Material Grades</h3>
+              <button type="button" onClick={addGrade} className="text-corporate flex items-center gap-1 text-xs font-bold hover:underline">
                 <Plus size={14} /> Add Grade
               </button>
             </div>
@@ -261,8 +261,8 @@ export default function ProductForm({ initialData, isEdit }: ProductFormProps) {
 
           <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 space-y-4">
             <div className="flex items-center justify-between border-b border-gray-100 pb-2">
-              <h3 className="font-display font-bold text-navy">Specifications (JSON)</h3>
-              <button type="button" onClick={addSpecRow} className="text-gold flex items-center gap-1 text-xs font-bold hover:underline">
+              <h3 className="font-display font-bold text-charcoal">Specifications (JSON)</h3>
+              <button type="button" onClick={addSpecRow} className="text-corporate flex items-center gap-1 text-xs font-bold hover:underline">
                 <Plus size={14} /> Add Row
               </button>
             </div>
@@ -293,7 +293,7 @@ export default function ProductForm({ initialData, isEdit }: ProductFormProps) {
         {/* Sidebar Fields */}
         <div className="space-y-6">
           <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 space-y-4">
-            <h3 className="font-display font-bold text-navy border-b border-gray-100 pb-2">Publishing</h3>
+            <h3 className="font-display font-bold text-charcoal border-b border-gray-100 pb-2">Publishing</h3>
             <label className="flex items-center gap-3 cursor-pointer">
               <div className="relative">
                 <input 
@@ -312,7 +312,7 @@ export default function ProductForm({ initialData, isEdit }: ProductFormProps) {
           </div>
 
           <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 space-y-4">
-            <h3 className="font-display font-bold text-navy border-b border-gray-100 pb-2">Primary Image</h3>
+            <h3 className="font-display font-bold text-charcoal border-b border-gray-100 pb-2">Primary Image</h3>
             
             {formData.primary_image_url ? (
               <div className="relative rounded-lg overflow-hidden border border-gray-200 aspect-square">
@@ -328,9 +328,9 @@ export default function ProductForm({ initialData, isEdit }: ProductFormProps) {
             ) : (
               <div className="aspect-square border-2 border-dashed border-gray-200 rounded-xl flex flex-col items-center justify-center text-gray-400 bg-gray-50">
                 <CldUploadWidget 
-                  uploadPreset="angel-metal-products"
+                  uploadPreset="yogh-infra-products"
                   options={{ 
-                    folder: 'angel-metal/products', 
+                    folder: 'yogh-infra/products', 
                     maxFiles: 5, 
                     resourceType: 'image' 
                   }}
@@ -341,7 +341,7 @@ export default function ProductForm({ initialData, isEdit }: ProductFormProps) {
                   {({ open }) => (
                     <button type="button" onClick={() => open()} className="flex flex-col items-center gap-2 p-6">
                       <ImageIcon size={32} />
-                      <span className="text-sm font-semibold text-navy">Upload via Cloudinary</span>
+                      <span className="text-sm font-semibold text-charcoal">Upload via Cloudinary</span>
                     </button>
                   )}
                 </CldUploadWidget>
@@ -357,7 +357,7 @@ export default function ProductForm({ initialData, isEdit }: ProductFormProps) {
           </div>
 
           <div className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 space-y-4">
-            <h3 className="font-display font-bold text-navy border-b border-gray-100 pb-2">SEO Metadata</h3>
+            <h3 className="font-display font-bold text-charcoal border-b border-gray-100 pb-2">SEO Metadata</h3>
             <div>
               <label className="block text-[10px] font-bold text-gray-400 uppercase mb-1">SEO Title</label>
               <input 

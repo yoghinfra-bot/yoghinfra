@@ -21,7 +21,7 @@ interface InquiryNotificationProps {
 
 export const InquiryNotification = ({ inquiry }: InquiryNotificationProps) => {
   const timestamp = new Date(inquiry?.created_at || Date.now()).toLocaleString();
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://angelmetalalloys.com';
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://yoghinfra.com';
   const adminLink = `${siteUrl}/admin/inquiries/${inquiry?.id}`;
 
   return (
@@ -33,7 +33,7 @@ export const InquiryNotification = ({ inquiry }: InquiryNotificationProps) => {
           {/* Header */}
           <Section style={header}>
             <Heading style={headerTitle}>
-              ANGEL METAL <span style={{ color: "#d4922a" }}>& ALLOYS</span>
+              Yogh Infra <span style={{ color: "#d4922a" }}>& ALLOYS</span>
             </Heading>
           </Section>
 
@@ -124,7 +124,7 @@ export const InquiryNotification = ({ inquiry }: InquiryNotificationProps) => {
           {/* Footer */}
           <Section style={footer}>
             <Text style={footerText}>
-              Angel Metal & Alloys Admin System<br />
+              YOGH INFRA Admin System<br />
               This is an automated notification. Please do not reply to this email.
             </Text>
           </Section>

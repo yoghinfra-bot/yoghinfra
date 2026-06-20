@@ -6,7 +6,7 @@ export const runtime = 'edge';
 export async function GET(req: NextRequest) {
   try {
     const { searchParams } = new URL(req.url);
-    const title = searchParams.get('title') || 'Angel Metal & Alloys';
+    const title = searchParams.get('title') || 'YOGH INFRA';
     const description = searchParams.get('description') || 'Manufacturer & Exporter of Stainless Steel/Carbon Steel Pipe Fittings, Flanges & Forged Components';
 
     return new ImageResponse(
@@ -46,7 +46,7 @@ export async function GET(req: NextRequest) {
               A
             </div>
             <div style={{ fontSize: 32, fontWeight: 'bold', letterSpacing: '1px' }}>
-              ANGEL METAL <span style={{ color: '#cda85c' }}>&amp; ALLOYS</span>
+              Yogh Infra <span style={{ color: '#cda85c' }}>&amp; ALLOYS</span>
             </div>
           </div>
           
